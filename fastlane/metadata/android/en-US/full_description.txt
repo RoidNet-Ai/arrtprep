@@ -12,4 +12,4 @@ These are NOT official ARRT questions. No one outside the ARRT knows the exact q
 
 ARRT Prep is an independent study app for ARRT exam prep. It is not affiliated with or endorsed by the American Registry of Radiologic Technologists (ARRT).
 
-Free tier with ads; Pro (weekly, monthly, yearly or lifetime) removes ads and unlocks unlimited mock exams.
+Free tier with ads; Pro (weekly, monthly, yearly or lifetime) unlocks unlimited mock exams and supports ongoing development.
