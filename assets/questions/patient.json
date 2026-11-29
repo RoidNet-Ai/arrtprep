@@ -610,6 +610,58 @@
    "answer": 0,
    "explanation": "Incident reports are internal and factual. Do not note them in the chart; the chart records only the facts of care.",
    "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-048",
+   "q": "Which action is correct before an exam on a patient with a urinary catheter?",
+   "choices": [
+    "Keep the bag below the bladder and avoid kinking the tubing",
+    "Place the bag on the patient's abdomen",
+    "Clamp the tube",
+    "Disconnect the tubing"
+   ],
+   "answer": 0,
+   "explanation": "Urine drains by gravity, so the bag stays lower than the bladder.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-049",
+   "q": "Which patient statement should be reported to the nurse before contrast injection?",
+   "choices": [
+    "Prior reaction to contrast media",
+    "I like coffee",
+    "I walked here",
+    "I slept well"
+   ],
+   "answer": 0,
+   "explanation": "A prior reaction raises the risk of another one.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-050",
+   "q": "When should a technologist perform hand hygiene?",
+   "choices": [
+    "Only at shift start",
+    "Only when gloves tear",
+    "Before and after every patient contact",
+    "Only after lunch"
+   ],
+   "answer": 2,
+   "explanation": "Hand hygiene is the single most effective way to prevent infection spread.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-051",
+   "q": "What is the best way to reduce anxiety in a child before an exam?",
+   "choices": [
+    "Say it will not hurt",
+    "Hide the equipment",
+    "Skip the explanation",
+    "Explain simply, honestly and in age-appropriate terms"
+   ],
+   "answer": 3,
+   "explanation": "Honest simple explanations build trust.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
   }
  ]
 }

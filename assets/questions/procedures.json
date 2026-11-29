@@ -597,6 +597,58 @@
    "answer": 3,
    "explanation": "The lateral projection shows the sella in profile with the interpupillary line perpendicular.",
    "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+  },
+  {
+   "id": "procedures-047",
+   "q": "Which routine view is performed for the elbow?",
+   "choices": [
+    "Axial only",
+    "Tunnel only",
+    "AP, oblique and lateral",
+    "PA only"
+   ],
+   "answer": 2,
+   "explanation": "The routine elbow series includes AP, oblique and lateral.",
+   "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed."
+  },
+  {
+   "id": "procedures-048",
+   "q": "How is the lateral wrist positioned?",
+   "choices": [
+    "Ulnar side down with the wrist in a true lateral",
+    "Palm down",
+    "Radial deviation",
+    "Pronated"
+   ],
+   "answer": 0,
+   "explanation": "The radial and ulnar styloids should superimpose.",
+   "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed."
+  },
+  {
+   "id": "procedures-049",
+   "q": "Which projection best shows a Colles fracture?",
+   "choices": [
+    "PA and lateral wrist",
+    "AP knee",
+    "Lateral foot",
+    "Chest"
+   ],
+   "answer": 0,
+   "explanation": "Colles fracture is a distal radius fracture.",
+   "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed."
+  },
+  {
+   "id": "procedures-050",
+   "q": "What is the routine ankle series?",
+   "choices": [
+    "PA only",
+    "Axial only",
+    "AP, oblique (mortise) and lateral",
+    "Tunnel only"
+   ],
+   "answer": 2,
+   "explanation": "Three views show the ankle joint.",
+   "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed."
   }
  ]
 }

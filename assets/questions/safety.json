@@ -610,6 +610,58 @@
    "answer": 0,
    "explanation": "Staff who hold patients wear protection and stay out of the beam. Pregnant staff should not hold.",
    "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-048",
+   "q": "Which component of the x-ray tube is the source of electrons?",
+   "choices": [
+    "Cathode filament",
+    "Anode target",
+    "Glass envelope",
+    "Rotor"
+   ],
+   "answer": 0,
+   "explanation": "Thermionic emission at the heated filament frees electrons.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-049",
+   "q": "Which kVp range is used for most extremity radiography?",
+   "choices": [
+    "50 to 70 kVp",
+    "120 to 150",
+    "10 to 20",
+    "200 to 250"
+   ],
+   "answer": 0,
+   "explanation": "Lower kVp gives contrast for thin parts.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-050",
+   "q": "Which unit is used for effective dose?",
+   "choices": [
+    "Gray",
+    "Coulomb",
+    "Sievert",
+    "Becquerel"
+   ],
+   "answer": 2,
+   "explanation": "Effective dose accounts for tissue weighting factors.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-051",
+   "q": "What is the minimum SSD for fixed fluoroscopy units?",
+   "choices": [
+    "10 cm",
+    "20 cm",
+    "5 cm",
+    "38 cm (15 in)"
+   ],
+   "answer": 3,
+   "explanation": "A minimum distance limits skin dose.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
   }
  ]
 }

@@ -597,6 +597,45 @@
    "answer": 3,
    "explanation": "The square law requires four times mAs when distance doubles.",
    "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+  },
+  {
+   "id": "image-047",
+   "q": "What is the effect of increasing kVp on exposure latitude?",
+   "choices": [
+    "It decreases latitude",
+    "No change",
+    "It increases latitude",
+    "It eliminates scatter"
+   ],
+   "answer": 2,
+   "explanation": "Higher kVp gives a longer scale of contrast, so more latitude.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+  },
+  {
+   "id": "image-048",
+   "q": "What does SNR stand for?",
+   "choices": [
+    "Signal-to-noise ratio",
+    "Scatter-to-noise rate",
+    "Speed-to-noise ratio",
+    "Signal-to-negative rate"
+   ],
+   "answer": 0,
+   "explanation": "Higher SNR gives a cleaner image.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+  },
+  {
+   "id": "image-049",
+   "q": "Which type of artifact is caused by a poorly erased CR plate?",
+   "choices": [
+    "Ghost image",
+    "Moire",
+    "Static",
+    "Fog"
+   ],
+   "answer": 0,
+   "explanation": "Residual signal appears on the next image.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
   }
  ]
 }
