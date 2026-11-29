@@ -5,7 +5,7 @@
       "q": "Which two identifiers should be used to confirm a patient's identity before an exam?",
       "choices": [
         "Full name and date of birth",
-        "Room number and diagnosis",
+        "Room number and diagnosis code",
         "Name and physician's name",
         "Age and insurance carrier"
       ],
@@ -31,7 +31,7 @@
       "q": "Which isolation category applies to a patient with suspected active tuberculosis?",
       "choices": [
         "Droplet precautions with a surgical mask only",
-        "Contact precautions with gown and gloves only",
+        "Contact precautions with gown and gloves only, plus a private room with the door closed",
         "Airborne precautions with an N95 respirator and negative-pressure room",
         "Standard precautions only"
       ],
@@ -43,7 +43,7 @@
       "id": "patient-004",
       "q": "What is the correct order for removing personal protective equipment?",
       "choices": [
-        "Mask first, then gown, then gloves",
+        "Mask first, then gown, then gloves, then goggles last of all steps",
         "Gown first, gloves last",
         "Goggles first, gloves and mask together",
         "Gloves first, then goggles and gown, then mask last"
@@ -71,7 +71,7 @@
       "choices": [
         "Normal",
         "Below the normal range and requiring prompt reporting",
-        "Mildly high",
+        "Mildly high and not requiring any further reporting at all",
         "Expected in healthy adults"
       ],
       "answer": 1,
@@ -82,7 +82,7 @@
       "id": "patient-007",
       "q": "A patient feels faint and becomes pale and sweaty while standing for an upright exam. What is the best first action?",
       "choices": [
-        "Have the patient keep standing and take deep breaths",
+        "Have the patient keep standing and take slow deep breaths first",
         "Give the patient water to drink",
         "Help the patient lie down and elevate the legs if possible",
         "Continue the exam quickly"
@@ -95,7 +95,7 @@
       "id": "patient-008",
       "q": "Which statement about informed consent is correct?",
       "choices": [
-        "A technologist may sign for any patient",
+        "A technologist may sign for any patient who is unable to read or understand the consent form",
         "Verbal consent is never valid",
         "Consent is only needed for surgery",
         "The patient must understand the procedure, risks and alternatives and agree voluntarily"
@@ -121,7 +121,7 @@
       "id": "patient-010",
       "q": "Which principle of proper body mechanics reduces back injury when lifting?",
       "choices": [
-        "Bend at the waist with the knees straight",
+        "Bend at the waist with the knees straight and hold the load well away from the trunk",
         "Keep a wide base of support, bend the knees and keep the load close to the body",
         "Hold the load away from the body to see better",
         "Twist the trunk while lifting"
@@ -148,7 +148,7 @@
       "q": "A sterile field is considered contaminated when:",
       "choices": [
         "Anyone breathes near it",
-        "A sterile glove touches the field center",
+        "A sterile glove touches the center of the field while it is being draped",
         "It is more than five minutes old",
         "An item below waist level or outside the 1-inch border touches it"
       ],
@@ -161,7 +161,7 @@
       "q": "Which contrast agent is most appropriate for a patient with a suspected bowel perforation?",
       "choices": [
         "A water-soluble iodinated contrast agent",
-        "Air only",
+        "Air only, with no contrast agent used at all",
         "Barium sulfate",
         "Any agent equally"
       ],
@@ -173,7 +173,7 @@
       "id": "patient-014",
       "q": "Which is the most serious type of reaction to iodinated contrast media?",
       "choices": [
-        "Mild nausea",
+        "Mild nausea after injection",
         "Anaphylactic reaction",
         "A warm sensation",
         "A metallic taste"
@@ -186,7 +186,7 @@
       "id": "patient-015",
       "q": "Which patient lab value is most relevant before giving iodinated IV contrast?",
       "choices": [
-        "Blood glucose only",
+        "Blood glucose only, measured that day",
         "Hemoglobin only",
         "Renal function (creatinine or eGFR)",
         "Cholesterol level"
@@ -225,7 +225,7 @@
       "id": "patient-018",
       "q": "Which action protects patient privacy under HIPAA?",
       "choices": [
-        "Posting exam results on social media",
+        "Posting exam results on social media with the patient's name removed from the post",
         "Discuss patient information only with those involved in the patient's care",
         "Sharing images with friends for training",
         "Leaving charts open at the front desk"
@@ -265,9 +265,9 @@
       "q": "Which method best helps a patient who does not speak your language to understand an exam?",
       "choices": [
         "Use a qualified interpreter and simple clear instructions",
-        "Ask a child to interpret",
+        "Ask a child to interpret for the parent during exam",
         "Speak louder in English",
-        "Skip the explanation"
+        "Skip the explanation and take the image as quickly as possible"
       ],
       "answer": 0,
       "explanation": "Qualified interpreters protect accuracy and privacy. Family members, especially children, are not appropriate substitutes for medical interpretation.",
@@ -277,7 +277,7 @@
       "id": "patient-022",
       "q": "The nurse reports that a patient on bed rest has an IV pole and oxygen. What should you do before moving the patient to the table?",
       "choices": [
-        "Disconnect everything first",
+        "Disconnect everything first, then reconnect it all once the patient has been moved",
         "Make sure lines, tubes and oxygen are secure and long enough before moving",
         "Move quickly before they tangle",
         "Ask the patient to hold the lines"
@@ -291,7 +291,7 @@
       "q": "A technologist notices bruises and fearful behavior in an elderly patient and suspects abuse. What should the technologist do?",
       "choices": [
         "Ignore it",
-        "Confront the caregiver in the waiting room",
+        "Confront the caregiver in the waiting room in front of other patients",
         "Report the concern through the facility's reporting channels",
         "Post about it online"
       ],
@@ -303,7 +303,7 @@
       "id": "patient-024",
       "q": "Which statement describes standard precautions?",
       "choices": [
-        "They apply only to infected patients",
+        "They apply only to patients who are known to have an infection",
         "They apply only to blood",
         "They apply only in the OR",
         "They apply to all patients regardless of diagnosis"
@@ -317,7 +317,7 @@
       "q": "Which patient position is used to help someone who is short of breath?",
       "choices": [
         "Fowler's position (sitting upright)",
-        "Trendelenburg",
+        "Trendelenburg with the head tilted down",
         "Supine flat",
         "Lithotomy"
       ],
@@ -329,7 +329,7 @@
       "id": "patient-026",
       "q": "For which of these is the patient's pregnancy status most important to confirm before an exam?",
       "choices": [
-        "Hand radiograph",
+        "Hand radiograph, since the hands are the most radiosensitive region",
         "Abdomen or pelvis radiography in a patient of childbearing age",
         "Wrist radiograph",
         "Foot radiograph"
@@ -343,7 +343,7 @@
       "q": "Which ARRT standard best describes the technologist's ethical duty to the patient?",
       "choices": [
         "Share patient details freely",
-        "Withhold care from difficult patients",
+        "Withhold care from difficult patients until they calm down and cooperate",
         "Provide care with dignity, respect and competence without discrimination",
         "Perform only the easiest exams"
       ],
@@ -355,7 +355,7 @@
       "id": "patient-028",
       "q": "Which statement about the normal adult systolic and diastolic blood pressure is correct?",
       "choices": [
-        "Below 160/100 mmHg is normal",
+        "Below 160/100 mmHg is normal for every adult patient",
         "Below 80/40 mmHg is normal",
         "Above 140/90 mmHg is normal",
         "Below 120/80 mmHg is considered normal"
@@ -369,7 +369,7 @@
       "q": "A patient on a stretcher has an IV bag. Where should the bag be positioned during transport?",
       "choices": [
         "Above the level of the patient's heart",
-        "Below the stretcher",
+        "Below the stretcher level near the wheels",
         "On the patient's abdomen",
         "Clamped on the floor"
       ],
@@ -381,10 +381,10 @@
       "id": "patient-030",
       "q": "What is the correct reaction when a patient reports chest pain during an exam?",
       "choices": [
-        "Finish the exposure first",
+        "Finish the exposure first, then check on the patient",
         "Stop the exam, stay with the patient and call for help",
         "Leave to find the chart",
-        "Ask the patient to sit up and wait"
+        "Ask the patient to sit up and wait for the pain to pass before the exposure"
       ],
       "answer": 1,
       "explanation": "Chest pain may signal a cardiac event. Patient safety comes first, so stop, stay and activate the emergency response.",
@@ -407,7 +407,7 @@
       "id": "patient-032",
       "q": "Which isolation is used to protect a severely immunocompromised patient from infection?",
       "choices": [
-        "Airborne isolation",
+        "Airborne isolation with a negative room",
         "Contact isolation",
         "Droplet isolation",
         "Protective (reverse) isolation"
@@ -421,7 +421,7 @@
       "q": "A patient has a tracheostomy and secretions. What should the technologist do if the tube becomes blocked and the patient cannot breathe?",
       "choices": [
         "Call for help immediately",
-        "Leave to find a mask",
+        "Leave to find a mask and tube",
         "Remove the tube",
         "Wait for the exposure"
       ],
@@ -459,7 +459,7 @@
       "id": "patient-036",
       "q": "What does the doctrine of respondeat superior mean?",
       "choices": [
-        "The patient is always responsible",
+        "The patient is always responsible for any injury during the exam",
         "The technologist is exempt from liability",
         "The physician is never liable",
         "The employer is responsible for an employee's actions on the job"
@@ -485,7 +485,7 @@
       "id": "patient-038",
       "q": "What is the best way to assist a visually impaired patient?",
       "choices": [
-        "Move quickly without speaking",
+        "Move quickly without speaking so the patient is not startled by long talk",
         "Identify yourself, explain what you are doing and describe the room",
         "Speak only to the companion",
         "Hold the patient's arm tightly"
@@ -498,7 +498,7 @@
       "id": "patient-039",
       "q": "In a code situation, which item is typically on a crash cart?",
       "choices": [
-        "Contrast media",
+        "Contrast media, barium and syringes for the next exam",
         "Only linens",
         "Defibrillator and emergency medications",
         "Lead aprons"
@@ -511,7 +511,7 @@
       "id": "patient-040",
       "q": "What is the most important action when a patient falls in the department?",
       "choices": [
-        "Lift the patient immediately",
+        "Lift the patient immediately and place him on the table",
         "Leave to find a chair",
         "Take an image first",
         "Check the patient before moving them and call for help"
@@ -527,7 +527,7 @@
         "Face the patient, speak clearly and reduce background noise",
         "Speak facing away",
         "Shout across the room",
-        "Use only written notes"
+        "Use only written notes, even when the patient can see and hear partly"
       ],
       "answer": 0,
       "explanation": "Clear speech with eye contact helps lip reading and understanding. Shouting distorts speech.",
@@ -537,7 +537,7 @@
       "id": "patient-042",
       "q": "Which sign is most associated with hypoglycemia?",
       "choices": [
-        "Fruity breath only",
+        "Fruity breath only, with warm dry skin",
         "Sweating, shakiness and confusion",
         "Warm dry skin",
         "Slow deep breathing"
@@ -550,7 +550,7 @@
       "id": "patient-043",
       "q": "What is a normal adult body temperature range by mouth?",
       "choices": [
-        "90 to 95 degrees F",
+        "90 to 95 degrees F (32 to 35 C) in most healthy adults",
         "101 to 104 degrees F",
         "About 97.7 to 99.5 degrees F (36.5 to 37.5 C)",
         "85 to 90 degrees F"
@@ -577,7 +577,7 @@
       "q": "What does a DNR order mean?",
       "choices": [
         "Do not attempt resuscitation if the heart or breathing stops",
-        "Do not treat",
+        "Do not treat the patient for any reason, including comfort care",
         "Do not image",
         "Do not discharge"
       ],
@@ -589,7 +589,7 @@
       "id": "patient-046",
       "q": "Which action best prevents falls in a patient on a radiographic table?",
       "choices": [
-        "Raise the table fully",
+        "Raise the table fully so the patient can sit up and get down easily",
         "Use safety straps and never leave the patient unattended",
         "Ask the patient to hold on",
         "Remove the side rails"
@@ -602,7 +602,7 @@
       "id": "patient-047",
       "q": "What is the purpose of an incident report?",
       "choices": [
-        "To be placed in the patient's chart",
+        "To be placed in the patient's chart as part of the exam record",
         "To assign blame",
         "To document an unusual event factually for quality improvement",
         "To replace the exam request"
@@ -615,7 +615,7 @@
       "id": "patient-048",
       "q": "Which action is correct before an exam on a patient with a urinary catheter?",
       "choices": [
-        "Disconnect the tubing",
+        "Disconnect the tubing and cap it until the exam has been completed",
         "Place the bag on the patient's abdomen",
         "Clamp the tube",
         "Keep the bag below the bladder and avoid kinking the tubing"
@@ -629,7 +629,7 @@
       "q": "Which patient statement should be reported to the nurse before contrast injection?",
       "choices": [
         "Prior reaction to contrast media",
-        "I like coffee",
+        "I like coffee in the morning with breakfast",
         "I walked here",
         "I slept well"
       ],
@@ -641,7 +641,7 @@
       "id": "patient-050",
       "q": "When should a technologist perform hand hygiene?",
       "choices": [
-        "Only at shift start",
+        "Only at the start and end of a shift",
         "Before and after every patient contact",
         "Only when gloves tear",
         "Only after lunch"
@@ -654,7 +654,7 @@
       "id": "patient-051",
       "q": "What is the best way to reduce anxiety in a child before an exam?",
       "choices": [
-        "Say it will not hurt",
+        "Say it will not hurt, even when it might hurt a little",
         "Hide the equipment",
         "Explain simply, honestly and in age-appropriate terms",
         "Skip the explanation"

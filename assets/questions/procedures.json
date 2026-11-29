@@ -5,7 +5,7 @@
       "q": "Which projection of the chest best demonstrates the lungs and heart in an upright adult?",
       "choices": [
         "PA with the patient upright at 72 inches SID",
-        "AP supine at 40 inches",
+        "AP supine at 40 inches using a portable unit at the bedside",
         "Lateral decubitus",
         "AP axial lordotic"
       ],
@@ -31,7 +31,7 @@
       "q": "Which view demonstrates free air under the diaphragm in a patient who cannot stand?",
       "choices": [
         "Prone",
-        "Supine AP with a vertical beam",
+        "Supine AP with a vertical beam and the patient lying flat",
         "Left lateral decubitus with the horizontal beam",
         "Erect lateral"
       ],
@@ -59,7 +59,7 @@
         "15 to 30 degrees cephalad",
         "Perpendicular",
         "15 degrees caudad",
-        "45 degrees medial"
+        "45 degrees medial and cephalad"
       ],
       "answer": 0,
       "explanation": "A cephalad angle projects the clavicle above the ribs and scapula.",
@@ -69,7 +69,7 @@
       "id": "procedures-006",
       "q": "What structure is visualized on an AP oblique (Grashey) projection of the shoulder?",
       "choices": [
-        "Acromioclavicular joint only",
+        "Acromioclavicular joint only, seen edge-on",
         "The glenohumeral joint space open",
         "Cervical spine",
         "Scapular body only"
@@ -96,7 +96,7 @@
       "q": "The patient is positioned for an AP knee. What is the correct central ray?",
       "choices": [
         "Parallel to the floor",
-        "Angled 45 degrees caudad",
+        "Angled 45 degrees caudad toward the tibial plateau and joint space",
         "Angled 30 degrees cephalad",
         "Perpendicular, 1/2 inch below the apex of the patella"
       ],
@@ -110,7 +110,7 @@
       "choices": [
         "45 degree oblique, showing the Scottie dog",
         "Lateral",
-        "Cross-table lateral",
+        "Cross-table lateral with the horizontal beam and grid",
         "AP weight-bearing"
       ],
       "answer": 0,
@@ -123,7 +123,7 @@
       "choices": [
         "Lateral",
         "AP open mouth (Open mouth odontoid)",
-        "Pillar",
+        "Pillar view for the articular masses",
         "Swimmer's"
       ],
       "answer": 1,
@@ -135,7 +135,7 @@
       "q": "Which contrast study evaluates the esophagus, stomach and duodenum?",
       "choices": [
         "IVU",
-        "Barium enema",
+        "Barium enema (lower GI)",
         "Upper GI series",
         "Cystogram"
       ],
@@ -147,7 +147,7 @@
       "id": "procedures-012",
       "q": "Which procedure images the kidneys, ureters and bladder using IV contrast?",
       "choices": [
-        "Retrograde cystogram",
+        "Retrograde cystogram with bladder fill",
         "Hysterosalpingogram",
         "Myelogram",
         "Intravenous urogram (IVU)"
@@ -162,7 +162,7 @@
       "choices": [
         "Lateral decubitus with the affected side up",
         "Prone",
-        "Supine AP only",
+        "Supine AP only, using a vertical central ray and low kVp",
         "Lordotic"
       ],
       "answer": 0,
@@ -173,7 +173,7 @@
       "id": "procedures-014",
       "q": "On a lateral skull, the interpupillary line should be:",
       "choices": [
-        "Parallel to the receptor",
+        "Parallel to the receptor and the beam",
         "Perpendicular to the image receptor",
         "Angled 15 degrees",
         "Parallel to the beam"
@@ -200,7 +200,7 @@
       "q": "Which view of the elbow shows the coronoid process free of superimposition?",
       "choices": [
         "AP only",
-        "Lateral flexed",
+        "Lateral flexed with the forearm resting in the true lateral position",
         "Axial olecranon",
         "Lateral oblique (coronoid view) with medial rotation"
       ],
@@ -213,7 +213,7 @@
       "q": "What kind of positioning demonstrates fluid levels in a joint or abdomen?",
       "choices": [
         "Horizontal beam, with the patient upright or in decubitus",
-        "Vertical beam, supine",
+        "Vertical beam, supine, with the patient lying flat for comfort",
         "High kVp only",
         "Compression"
       ],
@@ -225,7 +225,7 @@
       "id": "procedures-018",
       "q": "What is the proper breathing instruction for most abdominal projections?",
       "choices": [
-        "Full inspiration",
+        "Full inspiration and a deep breath",
         "Suspend respiration at expiration",
         "Continue breathing",
         "Panting"

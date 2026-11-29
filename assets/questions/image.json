@@ -30,7 +30,7 @@
       "id": "image-003",
       "q": "Increasing SID from 40 to 72 inches, with no other change, will:",
       "choices": [
-        "Increase receptor exposure",
+        "Increase receptor exposure and reduce magnification",
         "Increase magnification",
         "Decrease receptor exposure and magnification",
         "Have no effect"
@@ -43,7 +43,7 @@
       "id": "image-004",
       "q": "A technologist needs to maintain exposure when changing SID from 40 to 80 inches. The mAs must be changed by what factor?",
       "choices": [
-        "Doubled",
+        "Doubled for each 40 inches",
         "Unchanged",
         "Halved",
         "Multiplied by 4"
@@ -69,7 +69,7 @@
       "id": "image-006",
       "q": "Which grid ratio is defined as the height of the lead strips divided by what?",
       "choices": [
-        "The strip thickness",
+        "The strip thickness and the focal range",
         "The distance between the lead strips",
         "The grid frequency",
         "The focal distance"
@@ -82,7 +82,7 @@
       "id": "image-007",
       "q": "Which grid error results from an off-level or tilted grid?",
       "choices": [
-        "Moire effect",
+        "Moire effect caused by a stationary grid",
         "Quarter focus",
         "Grid cutoff across the whole image",
         "Moving blur"
@@ -97,7 +97,7 @@
       "choices": [
         "Larger OID",
         "Shorter SID",
-        "Larger focal spot",
+        "Larger focal spot size",
         "Smaller focal spot"
       ],
       "answer": 3,
@@ -123,7 +123,7 @@
       "choices": [
         "Peristalsis",
         "Voluntary motion, using short exposure times and clear breathing instructions",
-        "Involuntary tremor",
+        "Involuntary tremor and peristalsis that the patient cannot control during exposure",
         "Cardiac motion"
       ],
       "answer": 1,
@@ -134,10 +134,10 @@
       "id": "image-011",
       "q": "The anode heel effect is most noticeable with:",
       "choices": [
-        "Small receptors at long SID",
+        "Small receptors at long SID with a wide anode angle",
         "Grids only",
         "Large receptor sizes at short SID and steep anode angle",
-        "Low mAs only"
+        "Low mAs only, with a small receptor at a very long SID and no grid"
       ],
       "answer": 2,
       "explanation": "The intensity gradient is more evident when the beam is divergent, so short SID and a large field exaggerate it.",
@@ -147,7 +147,7 @@
       "id": "image-012",
       "q": "In digital radiography the exposure indicator is used to:",
       "choices": [
-        "Measure patient dose directly",
+        "Measure patient dose directly in milligray at the skin",
         "Cleans the plate",
         "Set kVp",
         "Show whether the receptor exposure was appropriate"
@@ -161,7 +161,7 @@
       "q": "Quantum mottle in a digital image is most likely caused by:",
       "choices": [
         "Too few photons reaching the detector",
-        "Long SID only",
+        "Long SID only, with an excessive mAs value",
         "Too small a field",
         "Too much mAs"
       ],
@@ -176,7 +176,7 @@
         "Reduction in exposure",
         "Gradual increase in exposure used because digital systems hide overexposure",
         "Faster exposure time",
-        "A new detector type"
+        "A new detector type that reduces the radiation needed for every image, making repeats rare"
       ],
       "answer": 1,
       "explanation": "Digital systems adjust brightness automatically, so overexposure may go unnoticed unless the exposure indicator is checked.",
@@ -186,7 +186,7 @@
       "id": "image-015",
       "q": "Which part of the characteristic curve describes film speed?",
       "choices": [
-        "Slope of the straight line",
+        "Slope of the straight line portion of the characteristic curve",
         "Base fog",
         "Position of the curve along the exposure axis",
         "Maximum density only"
@@ -201,7 +201,7 @@
       "choices": [
         "Collimation",
         "Grid selection",
-        "Filtering by the tube",
+        "Filtering by the tube and collimator",
         "Windowing (window width and level)"
       ],
       "answer": 3,
@@ -213,7 +213,7 @@
       "q": "Spatial resolution in digital imaging is determined mainly by:",
       "choices": [
         "Pixel size (pitch)",
-        "Bit depth",
+        "Bit depth of the matrix",
         "Window level",
         "kVp"
       ],
@@ -227,7 +227,7 @@
       "choices": [
         "Increase receptor exposure",
         "Improve scatter removal and require more exposure",
-        "Reduce patient dose",
+        "Reduce patient dose because less scatter is produced",
         "Decrease contrast"
       ],
       "answer": 1,
@@ -238,7 +238,7 @@
       "id": "image-019",
       "q": "A technologist uses 10 mAs at 40 inches. What mAs is needed at 60 inches to maintain exposure?",
       "choices": [
-        "15 mAs",
+        "15 mAs, calculated by direct proportion",
         "10 mAs",
         "22.5 mAs",
         "40 mAs"
@@ -251,7 +251,7 @@
       "id": "image-020",
       "q": "Which technical factor primarily controls scale of contrast on a digital image?",
       "choices": [
-        "Pixel pitch",
+        "Pixel pitch and the matrix size of the digital detector",
         "Collimator size",
         "SID only",
         "kVp, with processing adjustments for display"
@@ -265,7 +265,7 @@
       "q": "Penumbra is also called:",
       "choices": [
         "Geometric unsharpness",
-        "Quantum noise",
+        "Quantum noise and mottle",
         "Grid cutoff",
         "Motion blur"
       ],
@@ -277,7 +277,7 @@
       "id": "image-022",
       "q": "Which exposure change would produce the greatest increase in receptor exposure?",
       "choices": [
-        "Doubling mAs only",
+        "Doubling mAs only, while keeping kVp at its same value",
         "Doubling mAs and increasing kVp by 15 percent",
         "Increasing kVp by 5 percent",
         "Increasing the SID only"
@@ -291,7 +291,7 @@
       "q": "What is the unit of focal spot size commonly stated for a general radiographic tube?",
       "choices": [
         "Kilovolts",
-        "Milliamperes",
+        "Milliamperes, as a measure of tube current",
         "Millimeters (for example 0.6 and 1.2 mm)",
         "Hertz"
       ],
@@ -303,7 +303,7 @@
       "id": "image-024",
       "q": "Which artifact appears when a CR plate retains an earlier image?",
       "choices": [
-        "Moire",
+        "Moire pattern from a stationary grid",
         "Dead pixel",
         "Aliasing",
         "Ghosting from incomplete erasure"
@@ -317,8 +317,8 @@
       "q": "What does a high-contrast image show?",
       "choices": [
         "Few gray shades, with sharp black-and-white differences",
-        "Many gray shades",
-        "Low noise",
+        "Many gray shades with very soft gradual transitions",
+        "Low noise with a very wide range of gray shades across the entire image",
         "Only blur"
       ],
       "answer": 0,
@@ -342,7 +342,7 @@
       "id": "image-027",
       "q": "Which is true about the inverse square law and the exposure to the receptor?",
       "choices": [
-        "It increases with distance",
+        "It increases as the distance between source and receptor rises",
         "It depends on kVp only",
         "Receptor exposure falls by the square of the distance increase",
         "It is unrelated"
@@ -369,7 +369,7 @@
       "q": "What does foreshortening result from?",
       "choices": [
         "Part not parallel to the image receptor",
-        "Too much kVp",
+        "Too much kVp for the part thickness being imaged",
         "Large focal spot",
         "Long SID"
       ],
@@ -381,7 +381,7 @@
       "id": "image-030",
       "q": "Which type of distortion is caused by the object and the receptor not being parallel and the beam not perpendicular?",
       "choices": [
-        "Size distortion",
+        "Size distortion only",
         "Shape distortion",
         "Grid cutoff",
         "Quantum mottle"
@@ -397,7 +397,7 @@
         "Does not affect contrast",
         "Decreases contrast",
         "Increases contrast by absorbing more scatter",
-        "Increases noise only"
+        "Increases noise only, with no effect on contrast"
       ],
       "answer": 2,
       "explanation": "Fewer scatter photons reach the receptor, which improves contrast.",
@@ -407,7 +407,7 @@
       "id": "image-032",
       "q": "Why is a grid not used for most extremity exams?",
       "choices": [
-        "Grids are too costly",
+        "Grids are too costly for most extremity departments",
         "The grid reduces sharpness",
         "Extremities need more dose",
         "Little scatter is produced by thin body parts"
@@ -421,7 +421,7 @@
       "q": "What is the typical SID for a standard table-top exam?",
       "choices": [
         "40 inches (100 cm)",
-        "60 inches",
+        "60 inches (150 cm) for table-top",
         "20 inches",
         "120 inches"
       ],
@@ -473,8 +473,8 @@
       "q": "What is DICOM?",
       "choices": [
         "A standard for storing and transmitting medical images",
-        "A type of grid",
-        "A contrast agent",
+        "A type of grid used with digital detectors and plates",
+        "A contrast agent injected before computed tomography scans",
         "A radiation unit"
       ],
       "answer": 0,
@@ -488,7 +488,7 @@
         "Patient access control system",
         "Picture archiving and communication system",
         "Primary anode cooling system",
-        "Photon absorption and contrast system"
+        "Photon absorption and contrast system for the detector"
       ],
       "answer": 1,
       "explanation": "PACS stores, retrieves and displays images.",
@@ -499,7 +499,7 @@
       "q": "What does the term 'bit depth' describe in a digital image?",
       "choices": [
         "The matrix",
-        "The pixel size",
+        "The pixel size and spacing on the detector",
         "The number of gray shades available",
         "The field of view"
       ],
@@ -511,7 +511,7 @@
       "id": "image-040",
       "q": "Which factor increases with smaller pixel size for the same field of view?",
       "choices": [
-        "Noise",
+        "Noise and quantum mottle",
         "Contrast",
         "Patient dose",
         "Spatial resolution"
@@ -525,7 +525,7 @@
       "q": "What is the most common cause of image artifacts due to a dirty CR plate?",
       "choices": [
         "Dust or debris on the plate or reader",
-        "Wrong grid",
+        "Wrong grid ratio chosen for the body part",
         "Wrong kVp",
         "Wrong SID"
       ],
@@ -537,7 +537,7 @@
       "id": "image-042",
       "q": "What is the effect of reducing the field size by collimation on image contrast?",
       "choices": [
-        "Contrast decreases",
+        "Contrast decreases because more scatter reaches the plate",
         "Contrast improves because scatter decreases",
         "Contrast is unchanged",
         "The image is brighter"
@@ -551,7 +551,7 @@
       "q": "Which factor has the greatest effect on image sharpness caused by geometry?",
       "choices": [
         "mAs",
-        "Pixel size",
+        "Pixel size and the matrix size of the digital receptor",
         "Source-to-object and object-to-image distances",
         "Window level"
       ],
@@ -563,7 +563,7 @@
       "id": "image-044",
       "q": "Why is a longer exposure time used with a low mA setting?",
       "choices": [
-        "To reduce motion",
+        "To reduce motion by shortening the exposure time",
         "To lower the heat",
         "To reduce kVp",
         "To maintain mAs while using the small focal spot"
@@ -577,7 +577,7 @@
       "q": "What is the anode angle effect on field coverage?",
       "choices": [
         "A smaller angle gives a smaller maximum field at a given SID",
-        "A smaller angle gives a larger field",
+        "A smaller angle gives a larger field of coverage at the same SID",
         "No effect",
         "Angle only affects mAs"
       ],
@@ -589,7 +589,7 @@
       "id": "image-046",
       "q": "A technologist doubles the SID. To maintain receptor exposure, mAs should be:",
       "choices": [
-        "Doubled",
+        "Doubled, then rechecked",
         "Multiplied by 4",
         "Unchanged",
         "Halved"
@@ -629,7 +629,7 @@
       "q": "Which type of artifact is caused by a poorly erased CR plate?",
       "choices": [
         "Ghost image",
-        "Moire",
+        "Moire from grid lines",
         "Static",
         "Fog"
       ],
