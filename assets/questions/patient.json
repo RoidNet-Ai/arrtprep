@@ -1,0 +1,355 @@
+{
+ "questions": [
+  {
+   "id": "patient-001",
+   "q": "Which two identifiers should be used to confirm a patient's identity before an exam?",
+   "choices": [
+    "Room number and diagnosis",
+    "Full name and date of birth",
+    "Name and physician's name",
+    "Age and insurance carrier"
+   ],
+   "answer": 1,
+   "explanation": "Joint Commission patient safety goals require two patient-specific identifiers, usually full name and date of birth. Room number and diagnosis are not patient-specific and can be wrong.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-002",
+   "q": "Which hand hygiene method is required when hands are visibly soiled or after caring for a patient with C. difficile?",
+   "choices": [
+    "Alcohol-based hand rub",
+    "Sterile gloves only",
+    "A rinse-free wipe",
+    "Soap and water"
+   ],
+   "answer": 3,
+   "explanation": "Alcohol rubs do not kill C. difficile spores and cannot remove visible soil. Washing with soap and running water for at least 20 seconds does.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-003",
+   "q": "Which isolation category applies to a patient with suspected active tuberculosis?",
+   "choices": [
+    "Airborne precautions with an N95 respirator and negative-pressure room",
+    "Contact precautions with gown and gloves only",
+    "Droplet precautions with a surgical mask only",
+    "Standard precautions only"
+   ],
+   "answer": 0,
+   "explanation": "TB spreads on small airborne particles that stay suspended, so staff need a fit-tested N95 or higher respirator and the patient should be in a negative-pressure room.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-004",
+   "q": "What is the correct order for removing personal protective equipment?",
+   "choices": [
+    "Mask first, then gown, then gloves",
+    "Gown first, gloves last",
+    "Gloves first, then goggles and gown, then mask last",
+    "Goggles first, gloves and mask together"
+   ],
+   "answer": 2,
+   "explanation": "The most contaminated items (gloves) come off first and the mask last, followed by hand hygiene, to avoid transferring pathogens to the face and hands.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-005",
+   "q": "What is the normal adult resting pulse range?",
+   "choices": [
+    "30 to 50 beats per minute",
+    "100 to 140 beats per minute",
+    "60 to 100 beats per minute",
+    "40 to 60 beats per minute"
+   ],
+   "answer": 2,
+   "explanation": "A normal adult resting pulse is 60 to 100 bpm. Under 60 is bradycardia and over 100 is tachycardia.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-006",
+   "q": "A patient's oxygen saturation reads 88 percent on room air. This is best described as:",
+   "choices": [
+    "Below the normal range and requiring prompt reporting",
+    "Normal",
+    "Mildly high",
+    "Expected in healthy adults"
+   ],
+   "answer": 0,
+   "explanation": "Normal pulse oximetry is about 95 to 100 percent. A value of 88 percent suggests hypoxemia and should be reported to the nurse or physician promptly.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-007",
+   "q": "A patient feels faint and becomes pale and sweaty while standing for an upright exam. What is the best first action?",
+   "choices": [
+    "Have the patient keep standing and take deep breaths",
+    "Give the patient water to drink",
+    "Continue the exam quickly",
+    "Help the patient lie down and elevate the legs if possible"
+   ],
+   "answer": 3,
+   "explanation": "Fainting (syncope) results from low brain perfusion. Lying down restores blood flow and prevents a fall. Continue the exam only after the patient recovers.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-008",
+   "q": "Which statement about informed consent is correct?",
+   "choices": [
+    "A technologist may sign for any patient",
+    "The patient must understand the procedure, risks and alternatives and agree voluntarily",
+    "Consent is only needed for surgery",
+    "Verbal consent is never valid"
+   ],
+   "answer": 1,
+   "explanation": "Informed consent is the patient's right to a clear explanation and a free choice. The provider doing the procedure obtains it, and the technologist should never coerce.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-009",
+   "q": "Which legal term describes touching a patient without consent?",
+   "choices": [
+    "Assault",
+    "Battery",
+    "Libel",
+    "Slander"
+   ],
+   "answer": 1,
+   "explanation": "Battery is unwanted physical contact. Assault is a threat of such contact. Libel and slander are written and spoken defamation.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-010",
+   "q": "Which principle of proper body mechanics reduces back injury when lifting?",
+   "choices": [
+    "Bend at the waist with the knees straight",
+    "Twist the trunk while lifting",
+    "Hold the load away from the body to see better",
+    "Keep a wide base of support, bend the knees and keep the load close to the body"
+   ],
+   "answer": 3,
+   "explanation": "A wide base, flexed knees and a close load keep the center of gravity over the base and use leg muscles instead of the spine.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-011",
+   "q": "Before moving a patient from a stretcher to the table, which step comes first?",
+   "choices": [
+    "Lock the wheels of the stretcher and table",
+    "Raise the side rails and push the table away",
+    "Remove the patient's gown",
+    "Ask the patient to jump across"
+   ],
+   "answer": 0,
+   "explanation": "Locking the wheels prevents the equipment from drifting during the transfer and is the key first safety step.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-012",
+   "q": "A sterile field is considered contaminated when:",
+   "choices": [
+    "Anyone breathes near it",
+    "A sterile glove touches the field center",
+    "An item below waist level or outside the 1-inch border touches it",
+    "It is more than five minutes old"
+   ],
+   "answer": 2,
+   "explanation": "The outer inch of a sterile field is considered contaminated, and anything below waist level is not sterile. Sterile gloves may touch the sterile area.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-013",
+   "q": "Which contrast agent is most appropriate for a patient with a suspected bowel perforation?",
+   "choices": [
+    "Barium sulfate",
+    "Air only",
+    "A water-soluble iodinated contrast agent",
+    "Any agent equally"
+   ],
+   "answer": 2,
+   "explanation": "Barium leaking into the peritoneum can cause severe inflammation (barium peritonitis). Water-soluble iodinated media are absorbed more safely.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-014",
+   "q": "Which is the most serious type of reaction to iodinated contrast media?",
+   "choices": [
+    "Anaphylactic reaction",
+    "Mild nausea",
+    "A warm sensation",
+    "A metallic taste"
+   ],
+   "answer": 0,
+   "explanation": "Anaphylaxis can cause airway swelling, shock and cardiac arrest. Call for help, maintain the airway and follow the facility emergency protocol.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-015",
+   "q": "Which patient lab value is most relevant before giving iodinated IV contrast?",
+   "choices": [
+    "Blood glucose only",
+    "Hemoglobin only",
+    "Cholesterol level",
+    "Renal function (creatinine or eGFR)"
+   ],
+   "answer": 3,
+   "explanation": "Iodinated contrast is cleared by the kidneys and can harm patients with reduced renal function, so creatinine or eGFR is checked first.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-016",
+   "q": "A patient reports a shellfish allergy before IV contrast. What is the best response?",
+   "choices": [
+    "Refuse the exam",
+    "Report the history to the radiologist or nurse and follow protocol; shellfish allergy is not a reliable predictor of contrast reaction",
+    "Give the contrast without reporting",
+    "Switch to barium"
+   ],
+   "answer": 1,
+   "explanation": "Contrast reactions are not caused by the iodine in shellfish. Any allergy history should still be reported and documented so the physician can decide.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-017",
+   "q": "What is the normal adult respiratory rate at rest?",
+   "choices": [
+    "5 to 8 breaths per minute",
+    "12 to 20 breaths per minute",
+    "30 to 40 breaths per minute",
+    "20 to 30 breaths per minute"
+   ],
+   "answer": 1,
+   "explanation": "A normal adult breathes 12 to 20 times per minute. Rates outside this range should be reported.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-018",
+   "q": "Which action protects patient privacy under HIPAA?",
+   "choices": [
+    "Posting exam results on social media",
+    "Leaving charts open at the front desk",
+    "Sharing images with friends for training",
+    "Discuss patient information only with those involved in the patient's care"
+   ],
+   "answer": 3,
+   "explanation": "HIPAA allows access to protected health information only on a need-to-know basis. Casual discussion or posting images online violates privacy rules.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-019",
+   "q": "Which sign suggests that an IV site has infiltrated during an injection?",
+   "choices": [
+    "Swelling, coolness and pain at the site",
+    "Warmth and a pulse at the site",
+    "A rise in blood pressure",
+    "The patient feels a warm flush throughout the body"
+   ],
+   "answer": 0,
+   "explanation": "Infiltration means fluid leaks into surrounding tissue, causing swelling, pain and coolness. Stop the injection and notify the nurse or radiologist.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-020",
+   "q": "Where should a urinary drainage bag be kept during a patient transfer?",
+   "choices": [
+    "Above the level of the bladder",
+    "On the patient's chest",
+    "Below the level of the bladder",
+    "Clamped and lifted overhead"
+   ],
+   "answer": 2,
+   "explanation": "Keeping the bag below the bladder prevents backflow of urine, which could cause infection.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-021",
+   "q": "Which method best helps a patient who does not speak your language to understand an exam?",
+   "choices": [
+    "Speak louder in English",
+    "Ask a child to interpret",
+    "Use a qualified interpreter and simple clear instructions",
+    "Skip the explanation"
+   ],
+   "answer": 2,
+   "explanation": "Qualified interpreters protect accuracy and privacy. Family members, especially children, are not appropriate substitutes for medical interpretation.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-022",
+   "q": "The nurse reports that a patient on bed rest has an IV pole and oxygen. What should you do before moving the patient to the table?",
+   "choices": [
+    "Make sure lines, tubes and oxygen are secure and long enough before moving",
+    "Disconnect everything first",
+    "Move quickly before they tangle",
+    "Ask the patient to hold the lines"
+   ],
+   "answer": 0,
+   "explanation": "Check that lines have slack and equipment goes along with the patient. Do not disconnect lines unless it is your protocol.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-023",
+   "q": "A technologist notices bruises and fearful behavior in an elderly patient and suspects abuse. What should the technologist do?",
+   "choices": [
+    "Ignore it",
+    "Confront the caregiver in the waiting room",
+    "Post about it online",
+    "Report the concern through the facility's reporting channels"
+   ],
+   "answer": 3,
+   "explanation": "Healthcare workers are often mandated reporters. Follow facility policy and report to the supervisor or social services.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-024",
+   "q": "Which statement describes standard precautions?",
+   "choices": [
+    "They apply only to infected patients",
+    "They apply to all patients regardless of diagnosis",
+    "They apply only in the OR",
+    "They apply only to blood"
+   ],
+   "answer": 1,
+   "explanation": "Standard precautions assume all blood and body fluids may be infectious and are used with every patient.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-025",
+   "q": "Which patient position is used to help someone who is short of breath?",
+   "choices": [
+    "Trendelenburg",
+    "Fowler's position (sitting upright)",
+    "Supine flat",
+    "Lithotomy"
+   ],
+   "answer": 1,
+   "explanation": "Sitting upright lets the diaphragm drop and the lungs expand, which eases breathing. Trendelenburg tilts the head down and would worsen it.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-026",
+   "q": "For which of these is the patient's pregnancy status most important to confirm before an exam?",
+   "choices": [
+    "Hand radiograph",
+    "Foot radiograph",
+    "Wrist radiograph",
+    "Abdomen or pelvis radiography in a patient of childbearing age"
+   ],
+   "answer": 3,
+   "explanation": "The fetus is most radiosensitive, so ask about possible pregnancy before exams that irradiate the abdomen or pelvis and follow facility policy.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-027",
+   "q": "Which ARRT standard best describes the technologist's ethical duty to the patient?",
+   "choices": [
+    "Provide care with dignity, respect and competence without discrimination",
+    "Withhold care from difficult patients",
+    "Share patient details freely",
+    "Perform only the easiest exams"
+   ],
+   "answer": 0,
+   "explanation": "The ARRT Standards of Ethics require respect for patient rights, competence and nondiscrimination.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  }
+ ]
+}

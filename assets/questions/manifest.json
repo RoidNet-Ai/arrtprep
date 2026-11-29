@@ -1,0 +1,9 @@
+{
+ "categories": [
+  {"id": "patient", "title": "Patient Care & Management", "subtitle": "Communication, safety, infection control, contrast", "icon": "favorite", "endorsement": false},
+  {"id": "safety", "title": "Radiation Safety & Physics", "subtitle": "ALARA, dose limits, protection, interactions", "icon": "verified_user", "endorsement": false},
+  {"id": "image", "title": "Image Production & Evaluation", "subtitle": "Exposure factors, digital imaging, quality", "icon": "camera_alt", "endorsement": false},
+  {"id": "procedures", "title": "Radiographic Procedures", "subtitle": "Positioning, anatomy, projections", "icon": "accessibility_new", "endorsement": false}
+ ],
+ "files": {"patient": "patient.json", "safety": "safety.json", "image": "image.json", "procedures": "procedures.json"}
+}

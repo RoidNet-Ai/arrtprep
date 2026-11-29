@@ -1,0 +1,355 @@
+{
+ "questions": [
+  {
+   "id": "safety-001",
+   "q": "What does ALARA stand for?",
+   "choices": [
+    "Always limit all radiation allowed",
+    "Absorbed levels above regulatory authority",
+    "As low as reasonably achievable",
+    "Annual limit of acceptable radiation absorption"
+   ],
+   "answer": 2,
+   "explanation": "ALARA is the radiation protection philosophy that exposure should be kept as low as reasonably achievable using time, distance and shielding.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-002",
+   "q": "Which are the three cardinal principles of radiation protection?",
+   "choices": [
+    "Time, voltage and current",
+    "Distance, grid and filter",
+    "Time, distance and shielding",
+    "Shielding, contrast and speed"
+   ],
+   "answer": 2,
+   "explanation": "Reduce time near the source, increase distance and use shielding to minimize occupational dose.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-003",
+   "q": "If the distance from an x-ray source is doubled, the radiation intensity becomes:",
+   "choices": [
+    "One fourth",
+    "Half",
+    "Double",
+    "Four times"
+   ],
+   "answer": 0,
+   "explanation": "Inverse square law: intensity varies inversely with the square of the distance. Doubling the distance gives 1/2 squared = 1/4.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-004",
+   "q": "What is the annual occupational effective dose limit for radiation workers?",
+   "choices": [
+    "1 mSv (0.1 rem)",
+    "150 mSv (15 rem)",
+    "500 mSv (50 rem)",
+    "50 mSv (5 rem)"
+   ],
+   "answer": 3,
+   "explanation": "The NCRP and NRC annual effective dose limit for occupational exposure is 50 mSv. The public limit for continuous exposure is 1 mSv.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-005",
+   "q": "What is the total dose limit to the embryo-fetus of a declared pregnant radiographer for the entire gestation?",
+   "choices": [
+    "50 mSv",
+    "5 mSv (0.5 rem), with no more than 0.5 mSv in any month",
+    "1 mSv per month",
+    "15 mSv"
+   ],
+   "answer": 1,
+   "explanation": "NCRP recommends 5 mSv for the entire pregnancy and 0.5 mSv per month, once the pregnancy is declared.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-006",
+   "q": "Where should the personnel dosimeter normally be worn when a lead apron is used during fluoroscopy?",
+   "choices": [
+    "Under the apron at the waist only",
+    "At the collar, outside the apron",
+    "On the lead glove",
+    "In the pocket"
+   ],
+   "answer": 1,
+   "explanation": "The collar badge reflects the dose to the thyroid and lens area. A pregnant worker may also wear a second badge at the waist under the apron.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-007",
+   "q": "What is the minimum lead equivalent of a protective apron used in fluoroscopy?",
+   "choices": [
+    "0.05 mm Pb",
+    "0.1 mm Pb",
+    "2.0 mm Pb",
+    "0.5 mm Pb"
+   ],
+   "answer": 3,
+   "explanation": "Aprons worn in fluoroscopy must contain at least 0.5 mm lead equivalent. Gloves require at least 0.25 mm.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-008",
+   "q": "Which SI unit measures absorbed dose?",
+   "choices": [
+    "Gray (Gy)",
+    "Sievert (Sv)",
+    "Coulomb per kilogram",
+    "Becquerel"
+   ],
+   "answer": 0,
+   "explanation": "Gray measures absorbed dose. Sievert measures equivalent or effective dose, C/kg measures exposure in air and becquerel measures radioactivity.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-009",
+   "q": "Which interaction is the major source of scatter radiation and occupational exposure in diagnostic radiology?",
+   "choices": [
+    "Photoelectric absorption",
+    "Classical (coherent) scattering",
+    "Compton scattering",
+    "Pair production"
+   ],
+   "answer": 2,
+   "explanation": "At diagnostic energies Compton scatter produces scatter that exposes staff. Photoelectric absorption gives patient dose and contrast.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-010",
+   "q": "Which interaction contributes most to patient dose and radiographic contrast?",
+   "choices": [
+    "Compton scattering",
+    "Coherent scattering",
+    "Photoelectric absorption",
+    "Pair production"
+   ],
+   "answer": 2,
+   "explanation": "In photoelectric absorption the entire photon is absorbed, which adds patient dose and gives contrast between tissues with different atomic numbers.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-011",
+   "q": "What is the main purpose of added filtration in the x-ray tube housing?",
+   "choices": [
+    "Remove low-energy photons that only add to skin dose",
+    "Increase the contrast",
+    "Raise the kVp",
+    "Reduce focal spot size"
+   ],
+   "answer": 0,
+   "explanation": "Low-energy photons do not reach the image receptor but do irradiate the skin. Aluminum filtration removes them.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-012",
+   "q": "What is the minimum total filtration required for equipment operating above 70 kVp?",
+   "choices": [
+    "0.5 mm aluminum",
+    "1.0 mm aluminum",
+    "5.0 mm aluminum",
+    "2.5 mm aluminum equivalent"
+   ],
+   "answer": 3,
+   "explanation": "Federal regulations require at least 2.5 mm Al for tubes above 70 kVp.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-013",
+   "q": "Which tissue or cell type is among the most radiosensitive?",
+   "choices": [
+    "Nerve cells",
+    "Lymphocytes",
+    "Muscle cells",
+    "Mature bone"
+   ],
+   "answer": 1,
+   "explanation": "Per the law of Bergonie and Tribondeau, immature, rapidly dividing and undifferentiated cells are most sensitive. Lymphocytes are the most sensitive blood cells.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-014",
+   "q": "Stochastic effects of radiation are:",
+   "choices": [
+    "Effects only above a threshold",
+    "Random effects with no threshold, where probability rises with dose",
+    "Always acute",
+    "Only seen in the first week"
+   ],
+   "answer": 1,
+   "explanation": "Cancer and genetic effects are stochastic: probability increases with dose and no safe threshold is assumed. Deterministic effects need a threshold.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-015",
+   "q": "Which is an example of a deterministic (non-stochastic) effect?",
+   "choices": [
+    "Leukemia",
+    "Genetic mutation",
+    "Thyroid cancer",
+    "Skin erythema or cataract formation"
+   ],
+   "answer": 3,
+   "explanation": "Deterministic effects have a threshold and severity rises with dose, like erythema or cataract. Cancer is stochastic.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-016",
+   "q": "What is the minimum source-to-skin distance for a mobile fluoroscopy unit?",
+   "choices": [
+    "30 cm (12 in)",
+    "10 cm",
+    "15 cm",
+    "60 cm"
+   ],
+   "answer": 0,
+   "explanation": "Mobile fluoroscopes require at least 30 cm and fixed units at least 38 cm to limit skin dose.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-017",
+   "q": "What is the maximum allowable exposure rate for fluoroscopy at the tabletop under normal operation without high-level control?",
+   "choices": [
+    "1 R/min",
+    "50 R/min",
+    "10 R/min (88 mGy/min air kerma)",
+    "100 R/min"
+   ],
+   "answer": 2,
+   "explanation": "Federal limits set 10 R/min for standard fluoroscopy, with higher rates allowed only with high-level control and audible alarm.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-018",
+   "q": "What is the maximum permissible leakage radiation from the tube housing at 1 meter?",
+   "choices": [
+    "10 mR/hr",
+    "1 R/hr",
+    "100 mR/hr (1 mGy/hr)",
+    "1000 mR/hr"
+   ],
+   "answer": 2,
+   "explanation": "Tube housing leakage is limited to 100 mR/hr at 1 meter when operating at maximum rated conditions.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-019",
+   "q": "Which action best reduces patient dose without losing image quality?",
+   "choices": [
+    "Collimate to the area of interest",
+    "Increase mAs on all exams",
+    "Repeat the exam routinely",
+    "Use maximum field size"
+   ],
+   "answer": 0,
+   "explanation": "Collimation reduces the volume irradiated and scatter, which improves contrast while lowering dose.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-020",
+   "q": "Which device is most commonly used for personnel monitoring and measures dose by light stimulation?",
+   "choices": [
+    "Geiger-Muller counter",
+    "Film badge only",
+    "Pocket ion chamber",
+    "Optically stimulated luminescence (OSL) dosimeter"
+   ],
+   "answer": 3,
+   "explanation": "OSL badges use aluminum oxide crystals and are read with laser light. They are the most common badge in the US today.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-021",
+   "q": "Which statement about the heel effect is true?",
+   "choices": [
+    "Intensity is greater on the anode side",
+    "Beam intensity is greater on the cathode side of the tube",
+    "It is greater at long SID only",
+    "It disappears with the grid"
+   ],
+   "answer": 1,
+   "explanation": "Photons leaving the anode side pass through more target material and are absorbed, so the cathode side has greater intensity.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-022",
+   "q": "Which process produces most x-ray photons in the diagnostic range?",
+   "choices": [
+    "Characteristic radiation",
+    "Bremsstrahlung (braking) radiation",
+    "Compton scattering",
+    "Photoelectric absorption"
+   ],
+   "answer": 1,
+   "explanation": "Most x-rays at diagnostic energies come from electrons slowing near the target nucleus. Characteristic radiation makes up the minority.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-023",
+   "q": "Which is the best way to calculate the shielding of a personnel barrier?",
+   "choices": [
+    "Use the same lead for every room",
+    "Skip barriers for low kVp",
+    "Rely on room color",
+    "Use lead equivalent and the distance and workload for the room"
+   ],
+   "answer": 3,
+   "explanation": "Shielding design depends on workload, use factor, occupancy and distance. The primary barrier is typically 1/16 inch lead, secondary 1/32 inch.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-024",
+   "q": "Which statement describes the 10-day rule concept?",
+   "choices": [
+    "Elective abdominal exams of women of childbearing age were scheduled soon after menses to avoid early pregnancy",
+    "Film must be stored 10 days",
+    "Dosimeters are changed every 10 days",
+    "Patients must wait 10 days between exams"
+   ],
+   "answer": 0,
+   "explanation": "Historically elective exams were scheduled in the first 10 days after menses, when pregnancy is unlikely. Many facilities now use pregnancy screening policies instead.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-025",
+   "q": "What happens to radiation dose to the patient if mAs is doubled and everything else is unchanged?",
+   "choices": [
+    "Dose stays the same",
+    "Dose halves",
+    "Dose doubles",
+    "Dose is four times"
+   ],
+   "answer": 2,
+   "explanation": "Dose is directly proportional to mAs, so doubling the mAs doubles the exposure and patient dose.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-026",
+   "q": "Which area of a facility is a controlled area?",
+   "choices": [
+    "The waiting room",
+    "The parking lot",
+    "The area occupied by radiation workers who are monitored, such as the x-ray room",
+    "The cafeteria"
+   ],
+   "answer": 2,
+   "explanation": "Controlled areas are those occupied by trained radiation workers under supervision, with annual exposure up to 5 mSv or more expected.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-027",
+   "q": "If an exposure rate is 12 mR/hr at 2 meters, what is the rate at 4 meters?",
+   "choices": [
+    "3 mR/hr",
+    "6 mR/hr",
+    "24 mR/hr",
+    "1.5 mR/hr"
+   ],
+   "answer": 0,
+   "explanation": "Doubling distance cuts intensity to one fourth: 12 divided by 4 = 3 mR/hr.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  }
+ ]
+}
