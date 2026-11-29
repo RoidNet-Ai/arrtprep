@@ -350,6 +350,253 @@
    "answer": 0,
    "explanation": "Myelography images the spinal canal and nerve roots after intrathecal contrast, followed by CT or radiography.",
    "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+  },
+  {
+   "id": "procedures-028",
+   "q": "Where is the central ray for a PA chest located?",
+   "choices": [
+    "C7",
+    "T7, 3 to 4 inches below the vertebra prominens",
+    "L1",
+    "T1"
+   ],
+   "answer": 1,
+   "explanation": "Centering at about T7 places the lungs in the center of the image.",
+   "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+  },
+  {
+   "id": "procedures-029",
+   "q": "Which lateral chest position is standard?",
+   "choices": [
+    "Right lateral only",
+    "Left lateral against the receptor",
+    "Supine lateral",
+    "Prone lateral"
+   ],
+   "answer": 1,
+   "explanation": "The left lateral places the heart closer to the receptor, reducing magnification.",
+   "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+  },
+  {
+   "id": "procedures-030",
+   "q": "What is the best projection for a rib series above the diaphragm?",
+   "choices": [
+    "On expiration",
+    "During normal breathing",
+    "During a Valsalva",
+    "Suspend respiration on full inspiration"
+   ],
+   "answer": 3,
+   "explanation": "Full inspiration moves the diaphragm down so upper ribs show well. Lower ribs use expiration.",
+   "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+  },
+  {
+   "id": "procedures-031",
+   "q": "What does an AP projection of the abdomen with the patient supine demonstrate?",
+   "choices": [
+    "The kidney, ureter and bladder region (KUB)",
+    "The lungs",
+    "The skull",
+    "The spine only"
+   ],
+   "answer": 0,
+   "explanation": "The KUB shows the abdominal organs, and the beam is centered at the iliac crest.",
+   "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+  },
+  {
+   "id": "procedures-032",
+   "q": "Which structure is visualized with the AP projection of the ankle with the foot dorsiflexed and rotated 15 to 20 degrees medially?",
+   "choices": [
+    "The calcaneus",
+    "The phalanges",
+    "The mortise (ankle joint)",
+    "The patella"
+   ],
+   "answer": 2,
+   "explanation": "Medial rotation opens the ankle mortise so the talus appears evenly spaced to the malleoli.",
+   "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+  },
+  {
+   "id": "procedures-033",
+   "q": "What is the central ray angle for the AP axial calcaneus?",
+   "choices": [
+    "10 degrees caudad",
+    "Perpendicular",
+    "40 degrees cephalad",
+    "90 degrees"
+   ],
+   "answer": 2,
+   "explanation": "A 40 degree cephalad angle projects the calcaneus without superimposition of the talus.",
+   "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+  },
+  {
+   "id": "procedures-034",
+   "q": "Which projection shows the intercondylar fossa of the knee?",
+   "choices": [
+    "Tunnel view (Holmblad)",
+    "AP knee",
+    "Lateral knee",
+    "Sunrise"
+   ],
+   "answer": 0,
+   "explanation": "The flexed knee views show the intercondylar fossa and loose bodies.",
+   "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+  },
+  {
+   "id": "procedures-035",
+   "q": "What does the 'Y' view of the shoulder show?",
+   "choices": [
+    "Cervical rotation",
+    "Rib fractures",
+    "The clavicle",
+    "Scapular Y lateral: dislocation direction"
+   ],
+   "answer": 3,
+   "explanation": "The scapular Y shows anterior or posterior dislocation of the humeral head.",
+   "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+  },
+  {
+   "id": "procedures-036",
+   "q": "Which projection is standard for an AP of the hip?",
+   "choices": [
+    "External rotation",
+    "15 to 20 degrees internal rotation of the leg",
+    "Flexion",
+    "45 degrees abduction"
+   ],
+   "answer": 1,
+   "explanation": "Internal rotation places the femoral neck parallel to the receptor.",
+   "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+  },
+  {
+   "id": "procedures-037",
+   "q": "What is the central ray location for a lateral lumbar spine?",
+   "choices": [
+    "At T1",
+    "At the level of the iliac crest, about L4",
+    "At the symphysis",
+    "At the xiphoid"
+   ],
+   "answer": 1,
+   "explanation": "The ray is centered 1.5 inches above the crest for a lateral.",
+   "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+  },
+  {
+   "id": "procedures-038",
+   "q": "Which projection best demonstrates the sacroiliac joints in a PA oblique?",
+   "choices": [
+    "45 degrees",
+    "90 degrees",
+    "10 degrees",
+    "25 to 30 degrees oblique"
+   ],
+   "answer": 3,
+   "explanation": "The SI joints sit about 25 degrees from the coronal plane, so a 25 to 30 degree oblique opens them.",
+   "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+  },
+  {
+   "id": "procedures-039",
+   "q": "In a lateral cervical spine, the CR should be centered to:",
+   "choices": [
+    "C4, with the shoulders depressed",
+    "C1",
+    "T1",
+    "The occiput"
+   ],
+   "answer": 0,
+   "explanation": "Depress the shoulders and use a 72 inch SID to show through C7.",
+   "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+  },
+  {
+   "id": "procedures-040",
+   "q": "Which exam uses barium to evaluate swallowing function?",
+   "choices": [
+    "IVU",
+    "Cystogram",
+    "Modified barium swallow",
+    "Venogram"
+   ],
+   "answer": 2,
+   "explanation": "Videofluoroscopy with a speech pathologist assesses swallowing.",
+   "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+  },
+  {
+   "id": "procedures-041",
+   "q": "Which patient preparation is typical for a barium enema?",
+   "choices": [
+    "Fasting from water for 3 days",
+    "Taking iodine",
+    "Bowel cleansing and clear liquids",
+    "Fluid overload"
+   ],
+   "answer": 2,
+   "explanation": "The colon must be clean for good mucosal detail.",
+   "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+  },
+  {
+   "id": "procedures-042",
+   "q": "What does a cystogram demonstrate?",
+   "choices": [
+    "The urinary bladder",
+    "The kidney only",
+    "The gallbladder",
+    "The liver"
+   ],
+   "answer": 0,
+   "explanation": "Contrast is instilled through a catheter into the bladder.",
+   "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+  },
+  {
+   "id": "procedures-043",
+   "q": "Which imaging study demonstrates the biliary system with contrast?",
+   "choices": [
+    "Cystogram",
+    "Bronchogram",
+    "Pyelogram",
+    "Cholangiogram"
+   ],
+   "answer": 3,
+   "explanation": "T-tube or operative cholangiography fills the bile ducts.",
+   "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+  },
+  {
+   "id": "procedures-044",
+   "q": "What is a hysterosalpingogram?",
+   "choices": [
+    "An exam of the kidneys",
+    "An exam of the uterus and fallopian tubes",
+    "An exam of the bile ducts",
+    "An exam of the spine"
+   ],
+   "answer": 1,
+   "explanation": "Contrast is injected through the cervix to outline the uterine cavity and tubes.",
+   "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+  },
+  {
+   "id": "procedures-045",
+   "q": "A pediatric patient needs a chest x-ray in the supine position. Which device is commonly used?",
+   "choices": [
+    "No device",
+    "Pigg-O-Stat or similar immobilization",
+    "A grid",
+    "A sandbag only on the head"
+   ],
+   "answer": 1,
+   "explanation": "Immobilizers allow upright views while preventing motion.",
+   "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+  },
+  {
+   "id": "procedures-046",
+   "q": "Which projection of the skull best shows the sella turcica in profile?",
+   "choices": [
+    "PA skull",
+    "Towne",
+    "Submentovertex",
+    "Lateral skull"
+   ],
+   "answer": 3,
+   "explanation": "The lateral projection shows the sella in profile with the interpupillary line perpendicular.",
+   "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
   }
  ]
 }

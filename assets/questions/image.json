@@ -350,6 +350,253 @@
    "answer": 1,
    "explanation": "Intensity is inversely proportional to the distance squared, so doubling the SID reduces it to one fourth.",
    "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+  },
+  {
+   "id": "image-028",
+   "q": "Which term describes the blurring caused by patient movement?",
+   "choices": [
+    "Quantum mottle",
+    "Motion unsharpness",
+    "Geometric distortion",
+    "Noise"
+   ],
+   "answer": 1,
+   "explanation": "Motion blur is reduced by shorter exposure times, immobilization and instructions.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+  },
+  {
+   "id": "image-029",
+   "q": "What does foreshortening result from?",
+   "choices": [
+    "Too much kVp",
+    "Part not parallel to the image receptor",
+    "Large focal spot",
+    "Long SID"
+   ],
+   "answer": 1,
+   "explanation": "Angling the part toward the beam shortens its projected image.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+  },
+  {
+   "id": "image-030",
+   "q": "Which type of distortion is caused by the object and the receptor not being parallel and the beam not perpendicular?",
+   "choices": [
+    "Size distortion",
+    "Quantum mottle",
+    "Grid cutoff",
+    "Shape distortion"
+   ],
+   "answer": 3,
+   "explanation": "Shape distortion includes elongation and foreshortening.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+  },
+  {
+   "id": "image-031",
+   "q": "How does a high-ratio grid affect image contrast?",
+   "choices": [
+    "Increases contrast by absorbing more scatter",
+    "Decreases contrast",
+    "Does not affect contrast",
+    "Increases noise only"
+   ],
+   "answer": 0,
+   "explanation": "Fewer scatter photons reach the receptor, which improves contrast.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+  },
+  {
+   "id": "image-032",
+   "q": "Why is a grid not used for most extremity exams?",
+   "choices": [
+    "Grids are too costly",
+    "The grid reduces sharpness",
+    "Little scatter is produced by thin body parts",
+    "Extremities need more dose"
+   ],
+   "answer": 2,
+   "explanation": "Grids are used for parts over about 10 cm thick or with kVp above 60.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+  },
+  {
+   "id": "image-033",
+   "q": "What is the typical SID for a standard table-top exam?",
+   "choices": [
+    "20 inches",
+    "60 inches",
+    "40 inches (100 cm)",
+    "120 inches"
+   ],
+   "answer": 2,
+   "explanation": "Standard SID is 40 inches for most exams and 72 inches for erect chest.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+  },
+  {
+   "id": "image-034",
+   "q": "What is the term for the range of exposures a detector can record accurately?",
+   "choices": [
+    "Dynamic range",
+    "Spatial resolution",
+    "Pixel pitch",
+    "Contrast resolution"
+   ],
+   "answer": 0,
+   "explanation": "Digital detectors have a wide dynamic range, which allows forgiveness in exposure.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+  },
+  {
+   "id": "image-035",
+   "q": "Which image receptor uses a photostimulable phosphor?",
+   "choices": [
+    "Direct digital radiography",
+    "Film-screen",
+    "Fluoroscopy",
+    "Computed radiography"
+   ],
+   "answer": 3,
+   "explanation": "CR plates store energy that is released as light when scanned with a laser.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+  },
+  {
+   "id": "image-036",
+   "q": "Which detector converts x-rays directly to an electrical signal?",
+   "choices": [
+    "Cesium iodide with photodiode",
+    "Amorphous selenium flat panel",
+    "CR plate",
+    "Image intensifier"
+   ],
+   "answer": 1,
+   "explanation": "Direct conversion systems use amorphous selenium. Indirect systems use a scintillator.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+  },
+  {
+   "id": "image-037",
+   "q": "What is DICOM?",
+   "choices": [
+    "A type of grid",
+    "A standard for storing and transmitting medical images",
+    "A contrast agent",
+    "A radiation unit"
+   ],
+   "answer": 1,
+   "explanation": "DICOM defines image formats and communication between modalities and PACS.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+  },
+  {
+   "id": "image-038",
+   "q": "What does PACS stand for?",
+   "choices": [
+    "Patient access control system",
+    "Photon absorption and contrast system",
+    "Primary anode cooling system",
+    "Picture archiving and communication system"
+   ],
+   "answer": 3,
+   "explanation": "PACS stores, retrieves and displays images.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+  },
+  {
+   "id": "image-039",
+   "q": "What does the term 'bit depth' describe in a digital image?",
+   "choices": [
+    "The number of gray shades available",
+    "The pixel size",
+    "The matrix",
+    "The field of view"
+   ],
+   "answer": 0,
+   "explanation": "A 12-bit image has 4096 shades of gray.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+  },
+  {
+   "id": "image-040",
+   "q": "Which factor increases with smaller pixel size for the same field of view?",
+   "choices": [
+    "Noise",
+    "Contrast",
+    "Spatial resolution",
+    "Patient dose"
+   ],
+   "answer": 2,
+   "explanation": "More pixels across the matrix capture finer detail.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+  },
+  {
+   "id": "image-041",
+   "q": "What is the most common cause of image artifacts due to a dirty CR plate?",
+   "choices": [
+    "Wrong kVp",
+    "Wrong grid",
+    "Dust or debris on the plate or reader",
+    "Wrong SID"
+   ],
+   "answer": 2,
+   "explanation": "Plates and readers should be cleaned on schedule.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+  },
+  {
+   "id": "image-042",
+   "q": "What is the effect of reducing the field size by collimation on image contrast?",
+   "choices": [
+    "Contrast improves because scatter decreases",
+    "Contrast decreases",
+    "Contrast is unchanged",
+    "The image is brighter"
+   ],
+   "answer": 0,
+   "explanation": "Less irradiated tissue produces less scatter fog.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+  },
+  {
+   "id": "image-043",
+   "q": "Which factor has the greatest effect on image sharpness caused by geometry?",
+   "choices": [
+    "mAs",
+    "Pixel size",
+    "Window level",
+    "Source-to-object and object-to-image distances"
+   ],
+   "answer": 3,
+   "explanation": "Greater OID and smaller SID increase penumbra.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+  },
+  {
+   "id": "image-044",
+   "q": "Why is a longer exposure time used with a low mA setting?",
+   "choices": [
+    "To reduce motion",
+    "To maintain mAs while using the small focal spot",
+    "To reduce kVp",
+    "To lower the heat"
+   ],
+   "answer": 1,
+   "explanation": "The small focal spot has a lower heat capacity, which limits mA, so time increases.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+  },
+  {
+   "id": "image-045",
+   "q": "What is the anode angle effect on field coverage?",
+   "choices": [
+    "A smaller angle gives a larger field",
+    "A smaller angle gives a smaller maximum field at a given SID",
+    "No effect",
+    "Angle only affects mAs"
+   ],
+   "answer": 1,
+   "explanation": "Steeper anode angles limit field size because the beam is cut off by the target.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+  },
+  {
+   "id": "image-046",
+   "q": "A technologist doubles the SID. To maintain receptor exposure, mAs should be:",
+   "choices": [
+    "Doubled",
+    "Halved",
+    "Unchanged",
+    "Multiplied by 4"
+   ],
+   "answer": 3,
+   "explanation": "The square law requires four times mAs when distance doubles.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
   }
  ]
 }

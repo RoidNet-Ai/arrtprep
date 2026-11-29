@@ -350,6 +350,266 @@
    "answer": 0,
    "explanation": "Doubling distance cuts intensity to one fourth: 12 divided by 4 = 3 mR/hr.",
    "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-028",
+   "q": "The unit of equivalent dose in the SI system is the:",
+   "choices": [
+    "Gray",
+    "Sievert",
+    "Roentgen",
+    "Curie"
+   ],
+   "answer": 1,
+   "explanation": "Sievert accounts for the radiation weighting factor. For x-rays one gray equals one sievert of equivalent dose.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-029",
+   "q": "What is the effective dose limit for the general public for infrequent exposure?",
+   "choices": [
+    "50 mSv per year",
+    "5 mSv per year",
+    "0.5 mSv per year",
+    "100 mSv per year"
+   ],
+   "answer": 1,
+   "explanation": "NCRP recommends 1 mSv for continuous exposure and 5 mSv for infrequent exposure.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-030",
+   "q": "What is the annual dose limit to the lens of the eye for radiation workers?",
+   "choices": [
+    "15 mSv",
+    "500 mSv",
+    "50 mSv",
+    "150 mSv"
+   ],
+   "answer": 3,
+   "explanation": "NCRP Report 116 sets 150 mSv for the lens, 500 mSv for skin and extremities.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-031",
+   "q": "What is the annual occupational equivalent dose limit for the skin and extremities?",
+   "choices": [
+    "500 mSv",
+    "50 mSv",
+    "150 mSv",
+    "5 mSv"
+   ],
+   "answer": 0,
+   "explanation": "Skin, hands and feet tolerate higher limits than the whole body because of lower organ risk.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-032",
+   "q": "The cumulative effective dose limit for a worker is:",
+   "choices": [
+    "1 mSv times age",
+    "50 mSv times age",
+    "10 mSv times age in years",
+    "100 mSv"
+   ],
+   "answer": 2,
+   "explanation": "NCRP recommends the lifetime limit of age in years times 10 mSv.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-033",
+   "q": "Which type of radiation exposure is the primary source of occupational exposure during fluoroscopy?",
+   "choices": [
+    "Primary beam",
+    "Leakage radiation",
+    "Scatter radiation from the patient",
+    "Cosmic radiation"
+   ],
+   "answer": 2,
+   "explanation": "Staff stand outside the primary beam, so patient scatter is the main source.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-034",
+   "q": "Which of these has the highest radiation weighting factor?",
+   "choices": [
+    "Alpha particles",
+    "X-rays",
+    "Gamma rays",
+    "Beta particles"
+   ],
+   "answer": 0,
+   "explanation": "Alpha particles have a weighting factor of 20, while x-rays, gamma and beta are 1.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-035",
+   "q": "What does LET stand for?",
+   "choices": [
+    "Light energy threshold",
+    "Low exposure time",
+    "Lead equivalent thickness",
+    "Linear energy transfer"
+   ],
+   "answer": 3,
+   "explanation": "LET is the energy deposited per unit length of travel. High LET radiation causes more biological damage.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-036",
+   "q": "Which is the most sensitive organ system in acute radiation syndrome at moderate doses?",
+   "choices": [
+    "Central nervous system",
+    "Hematopoietic system",
+    "Skin",
+    "Bone"
+   ],
+   "answer": 1,
+   "explanation": "The hematopoietic syndrome appears at about 2 to 10 Gy with lymphocyte depletion first.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-037",
+   "q": "Which is the LD 50/60 for humans without medical care?",
+   "choices": [
+    "0.3 Gy",
+    "About 3 to 4 Gy",
+    "30 Gy",
+    "100 Gy"
+   ],
+   "answer": 1,
+   "explanation": "LD 50/60 is the dose that kills half of exposed persons within 60 days.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-038",
+   "q": "Which fetal effect is greatest during organogenesis (weeks 2 to 10)?",
+   "choices": [
+    "Childhood leukemia only",
+    "No effect",
+    "Fetal weight gain",
+    "Congenital malformations"
+   ],
+   "answer": 3,
+   "explanation": "Organogenesis is the most sensitive period for structural defects.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-039",
+   "q": "The thickness of lead needed for a primary protective barrier is typically:",
+   "choices": [
+    "1/16 inch",
+    "1/64 inch",
+    "1/4 inch",
+    "1 inch"
+   ],
+   "answer": 0,
+   "explanation": "Primary barriers are 1/16 inch lead, secondary barriers 1/32 inch.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-040",
+   "q": "The primary protective barrier is the one that:",
+   "choices": [
+    "Protects against leakage only",
+    "Is only found in fluoroscopy",
+    "The useful beam can strike directly",
+    "Is only the floor"
+   ],
+   "answer": 2,
+   "explanation": "Primary barriers intercept the useful beam. Secondary barriers protect against scatter and leakage.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-041",
+   "q": "Which unit measures radiation exposure in air in the SI system?",
+   "choices": [
+    "Gray",
+    "Sievert",
+    "Coulomb per kilogram",
+    "Rad"
+   ],
+   "answer": 2,
+   "explanation": "Roentgen is the traditional unit and equals 2.58 x 10 to the minus 4 C/kg.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-042",
+   "q": "What is the effect of increasing kVp on patient dose when mAs is reduced to keep exposure constant?",
+   "choices": [
+    "Skin dose decreases",
+    "Skin dose increases",
+    "No change",
+    "Dose triples"
+   ],
+   "answer": 0,
+   "explanation": "Higher kVp is more penetrating, so fewer photons are needed and entrance skin dose drops.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-043",
+   "q": "Which of these shields protects the gonads best during an AP pelvis of a male patient?",
+   "choices": [
+    "A lead apron on the abdomen",
+    "A flat shield on the ribs",
+    "No shield is possible",
+    "Contact shield placed over the testes"
+   ],
+   "answer": 3,
+   "explanation": "A properly placed gonadal shield reduces dose without hiding anatomy of interest. Follow current facility policy.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-044",
+   "q": "What is the purpose of a bucky factor?",
+   "choices": [
+    "To measure kVp",
+    "To indicate how much exposure must increase when a grid is used",
+    "To measure SID",
+    "To measure focal spot"
+   ],
+   "answer": 1,
+   "explanation": "Bucky factor equals exposure with grid divided by exposure without grid.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-045",
+   "q": "A lead apron should be stored:",
+   "choices": [
+    "Folded in a drawer",
+    "Hung on a rack or laid flat, not folded",
+    "Crumpled in a bin",
+    "In direct sun"
+   ],
+   "answer": 1,
+   "explanation": "Folding cracks the lead lining, reducing protection. Aprons are inspected for cracks.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-046",
+   "q": "Who must be monitored with a personnel dosimeter?",
+   "choices": [
+    "Only physicians",
+    "Only patients",
+    "Only visitors",
+    "Workers likely to receive more than 10 percent of the dose limit"
+   ],
+   "answer": 3,
+   "explanation": "Monitoring is required when exposure is likely to exceed 10 percent of annual limits.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+  },
+  {
+   "id": "safety-047",
+   "q": "Which action is correct when holding a patient is unavoidable?",
+   "choices": [
+    "Hold with lead apron and gloves, never in the primary beam, and rotate staff",
+    "Let a pregnant worker hold",
+    "Hold without lead",
+    "Hold inside the beam"
+   ],
+   "answer": 0,
+   "explanation": "Staff who hold patients wear protection and stay out of the beam. Pregnant staff should not hold.",
+   "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
   }
  ]
 }

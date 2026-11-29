@@ -1,7 +1,7 @@
 ARRT Prep helps you study for the ARRT Radiography certification exam with original practice questions written by RoidNet from public, verifiable sources: standard radiologic technology textbooks, CDC infection-control guidance and federal radiation-protection limits.
 
 What you get:
-• 108 original practice questions across four content areas: Patient Care and Management; Radiation Safety and Physics; Image Production and Evaluation; Radiographic Procedures
+• 186 original practice questions across four content areas: Patient Care and Management; Radiation Safety and Physics; Image Production and Evaluation; Radiographic Procedures
 • A timed mock exam at a realistic pace
 • Rationales and a cited source on every question so you can verify each answer yourself
 • Missed-questions review: anything you get wrong comes back until you answer it right twice in a row

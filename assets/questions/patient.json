@@ -350,6 +350,266 @@
    "answer": 0,
    "explanation": "The ARRT Standards of Ethics require respect for patient rights, competence and nondiscrimination.",
    "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-028",
+   "q": "Which statement about the normal adult systolic and diastolic blood pressure is correct?",
+   "choices": [
+    "Below 160/100 mmHg is normal",
+    "Below 120/80 mmHg is considered normal",
+    "Above 140/90 mmHg is normal",
+    "Below 80/40 mmHg is normal"
+   ],
+   "answer": 1,
+   "explanation": "Normal blood pressure is below 120/80 mmHg. Readings of 130/80 or higher are classed as hypertension under current ACC/AHA guidance.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-029",
+   "q": "A patient on a stretcher has an IV bag. Where should the bag be positioned during transport?",
+   "choices": [
+    "Below the stretcher",
+    "Above the level of the patient's heart",
+    "On the patient's abdomen",
+    "Clamped on the floor"
+   ],
+   "answer": 1,
+   "explanation": "The bag must hang higher than the vein so gravity keeps fluid flowing and blood does not back up into the tubing.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-030",
+   "q": "What is the correct reaction when a patient reports chest pain during an exam?",
+   "choices": [
+    "Finish the exposure first",
+    "Ask the patient to sit up and wait",
+    "Leave to find the chart",
+    "Stop the exam, stay with the patient and call for help"
+   ],
+   "answer": 3,
+   "explanation": "Chest pain may signal a cardiac event. Patient safety comes first, so stop, stay and activate the emergency response.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-031",
+   "q": "Which type of precautions requires a gown and gloves for a patient with MRSA wound drainage?",
+   "choices": [
+    "Contact precautions",
+    "Airborne precautions",
+    "Droplet precautions",
+    "Reverse isolation"
+   ],
+   "answer": 0,
+   "explanation": "Contact precautions prevent spread by direct or indirect touch. Gown and gloves are worn on entering the room.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-032",
+   "q": "Which isolation is used to protect a severely immunocompromised patient from infection?",
+   "choices": [
+    "Airborne isolation",
+    "Contact isolation",
+    "Protective (reverse) isolation",
+    "Droplet isolation"
+   ],
+   "answer": 2,
+   "explanation": "Protective isolation protects the patient, so visitors and staff use masks and clean gowns and anyone ill stays out.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-033",
+   "q": "A patient has a tracheostomy and secretions. What should the technologist do if the tube becomes blocked and the patient cannot breathe?",
+   "choices": [
+    "Remove the tube",
+    "Leave to find a mask",
+    "Call for help immediately",
+    "Wait for the exposure"
+   ],
+   "answer": 2,
+   "explanation": "An obstructed airway is an emergency. Call the nurse or rapid response and do not attempt procedures outside your scope.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-034",
+   "q": "Which is an example of nonmaleficence?",
+   "choices": [
+    "Doing no harm to the patient",
+    "Telling the truth",
+    "Keeping promises",
+    "Treating all patients equally"
+   ],
+   "answer": 0,
+   "explanation": "Nonmaleficence means avoiding harm. Veracity is truthfulness, fidelity is keeping promises and justice is fairness.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-035",
+   "q": "Which term describes an unintended failure to give the care a reasonably prudent technologist would give?",
+   "choices": [
+    "Assault",
+    "Slander",
+    "Invasion of privacy",
+    "Negligence"
+   ],
+   "answer": 3,
+   "explanation": "Negligence is a failure to act as a reasonable professional would, which causes harm to the patient.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-036",
+   "q": "What does the doctrine of respondeat superior mean?",
+   "choices": [
+    "The patient is always responsible",
+    "The employer is responsible for an employee's actions on the job",
+    "The physician is never liable",
+    "The technologist is exempt from liability"
+   ],
+   "answer": 1,
+   "explanation": "Let the master answer: employers may be held liable for employee negligence within the scope of employment.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-037",
+   "q": "Which patient is at highest risk for a latex allergy reaction?",
+   "choices": [
+    "A patient with a broken arm",
+    "A patient with spina bifida",
+    "A patient with pneumonia",
+    "A healthy adult"
+   ],
+   "answer": 1,
+   "explanation": "Repeated exposure to latex during surgeries and catheters in spina bifida patients raises sensitization risk, so use latex-free supplies.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-038",
+   "q": "What is the best way to assist a visually impaired patient?",
+   "choices": [
+    "Move quickly without speaking",
+    "Hold the patient's arm tightly",
+    "Speak only to the companion",
+    "Identify yourself, explain what you are doing and describe the room"
+   ],
+   "answer": 3,
+   "explanation": "Clear verbal descriptions maintain safety and dignity. Offer an arm for guidance only when the patient agrees.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-039",
+   "q": "In a code situation, which item is typically on a crash cart?",
+   "choices": [
+    "Defibrillator and emergency medications",
+    "Only linens",
+    "Contrast media",
+    "Lead aprons"
+   ],
+   "answer": 0,
+   "explanation": "The cart holds airway tools, a defibrillator and emergency drugs for resuscitation.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-040",
+   "q": "What is the most important action when a patient falls in the department?",
+   "choices": [
+    "Lift the patient immediately",
+    "Leave to find a chair",
+    "Check the patient before moving them and call for help",
+    "Take an image first"
+   ],
+   "answer": 2,
+   "explanation": "Do not move a patient who may have a spinal or hip injury. Assess, summon assistance and report per policy.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-041",
+   "q": "Which communication technique is best with a patient who is hearing impaired?",
+   "choices": [
+    "Shout across the room",
+    "Speak facing away",
+    "Face the patient, speak clearly and reduce background noise",
+    "Use only written notes"
+   ],
+   "answer": 2,
+   "explanation": "Clear speech with eye contact helps lip reading and understanding. Shouting distorts speech.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-042",
+   "q": "Which sign is most associated with hypoglycemia?",
+   "choices": [
+    "Sweating, shakiness and confusion",
+    "Fruity breath only",
+    "Warm dry skin",
+    "Slow deep breathing"
+   ],
+   "answer": 0,
+   "explanation": "Low blood glucose causes adrenergic symptoms and confusion. Report it and follow protocol for giving sugar.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-043",
+   "q": "What is a normal adult body temperature range by mouth?",
+   "choices": [
+    "90 to 95 degrees F",
+    "101 to 104 degrees F",
+    "85 to 90 degrees F",
+    "About 97.7 to 99.5 degrees F (36.5 to 37.5 C)"
+   ],
+   "answer": 3,
+   "explanation": "Oral temperatures normally fall near 98.6 F. A temperature of 100.4 F or higher is generally a fever.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-044",
+   "q": "Which of the following is an advance directive?",
+   "choices": [
+    "A discharge summary",
+    "A living will",
+    "An x-ray requisition",
+    "An incident report"
+   ],
+   "answer": 1,
+   "explanation": "A living will states the patient's wishes about life-sustaining treatment. DNR orders are medical orders based on the patient's wishes.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-045",
+   "q": "What does a DNR order mean?",
+   "choices": [
+    "Do not treat",
+    "Do not attempt resuscitation if the heart or breathing stops",
+    "Do not image",
+    "Do not discharge"
+   ],
+   "answer": 1,
+   "explanation": "A DNR affects only resuscitation. All other care and imaging continue as ordered.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-046",
+   "q": "Which action best prevents falls in a patient on a radiographic table?",
+   "choices": [
+    "Raise the table fully",
+    "Remove the side rails",
+    "Ask the patient to hold on",
+    "Use safety straps and never leave the patient unattended"
+   ],
+   "answer": 3,
+   "explanation": "Straps, rails and constant attendance prevent falls from narrow tables.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+  },
+  {
+   "id": "patient-047",
+   "q": "What is the purpose of an incident report?",
+   "choices": [
+    "To document an unusual event factually for quality improvement",
+    "To assign blame",
+    "To be placed in the patient's chart",
+    "To replace the exam request"
+   ],
+   "answer": 0,
+   "explanation": "Incident reports are internal and factual. Do not note them in the chart; the chart records only the facts of care.",
+   "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
   }
  ]
 }
