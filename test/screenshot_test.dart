@@ -87,21 +87,13 @@ void main() {
     await _loadFonts();
     // Seed realistic progress so the home screenshot shows a live app.
     final today = DateTime.now().toIso8601String().substring(0, 10);
-    final demoAttempts = <String, int>{
-      for (var i = 1; i <= 22; i++)
-        'gk-${i.toString().padLeft(3, '0')}': 1,
-      'ab-001': 1, 'ab-002': 1, 'ab-003': 1, 'ab-004': 1,
-    };
-    final demoCorrect = <String, int>{
-      for (var i = 1; i <= 18; i++)
-        'gk-${i.toString().padLeft(3, '0')}': 1,
-      'ab-001': 1, 'ab-002': 1,
-    };
+    final demoAttempts = <String, int>{'image-001': 1, 'patient-001': 1, 'procedures-001': 1, 'safety-001': 1, 'image-002': 1, 'patient-002': 1, 'procedures-002': 1, 'safety-002': 1, 'image-003': 1, 'patient-003': 1, 'procedures-003': 1, 'safety-003': 1, 'image-004': 1, 'patient-004': 1, 'procedures-004': 1, 'safety-004': 1, 'image-005': 1, 'patient-005': 1, 'procedures-005': 1, 'safety-005': 1, 'image-006': 1, 'patient-006': 1, 'procedures-006': 1, 'safety-006': 1, 'image-007': 1, 'patient-007': 1};
+    final demoCorrect = <String, int>{'image-001': 1, 'patient-001': 1, 'procedures-001': 1, 'safety-001': 1, 'image-002': 1, 'patient-002': 1, 'procedures-002': 1, 'safety-002': 1, 'image-003': 1, 'patient-003': 1, 'procedures-003': 1, 'safety-003': 1, 'image-004': 1, 'patient-004': 1, 'procedures-004': 1, 'safety-004': 1, 'image-005': 1, 'patient-005': 1, 'procedures-005': 1};
     SharedPreferences.setMockInitialValues({
       'progress_v1': jsonEncode({
         'attempts': demoAttempts,
         'correct': demoCorrect,
-        'missedStreak': {'gk-020': 0, 'gk-021': 0},
+        'missedStreak': {'procedures-007': 0, 'safety-007': 0},
         'bookmarks': <String>[],
         'exams': <dynamic>[
           {
