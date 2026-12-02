@@ -67,7 +67,7 @@
     },
     {
       "id": "safety-006",
-      "q": "Where should the personnel dosimeter normally be worn when a lead apron is used during fluoroscopy?",
+      "q": "When wearing a lead apron during fluoroscopy, where is the collar dosimeter worn?",
       "choices": [
         "Under the apron at the waist only",
         "At the collar, outside the apron",
@@ -75,7 +75,7 @@
         "In the pocket"
       ],
       "answer": 1,
-      "explanation": "The collar badge reflects the dose to the thyroid and lens area. A pregnant worker may also wear a second badge at the waist under the apron.",
+      "explanation": "With a lead apron, NCRP guidance places the badge at the collar outside the apron to estimate thyroid and lens dose; a second badge worn under the apron at the waist tracks the whole-body dose.",
       "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
     },
     {
@@ -790,7 +790,7 @@
         "In a pocket of the apron"
       ],
       "answer": 1,
-      "explanation": "Under the apron at waist or chest level measures the dose to protected organs; a collar badge estimates thyroid and lens dose.",
+      "explanation": "When two badges are issued, the whole-body badge is worn at waist or chest level under the apron to measure dose to protected organs; a collar badge outside the apron estimates thyroid and lens dose.",
       "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
     },
     {
