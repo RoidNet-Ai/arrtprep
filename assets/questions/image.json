@@ -504,7 +504,7 @@
         "The field of view"
       ],
       "answer": 2,
-      "explanation": "A 12-bit image has 4096 shades of gray.",
+      "explanation": "Bit depth sets how many gray shades each pixel can show: a 12-bit image stores 2^12 = 4096 shades of gray.",
       "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
     },
     {
@@ -621,7 +621,7 @@
         "Signal-to-noise ratio"
       ],
       "answer": 3,
-      "explanation": "Higher SNR gives a cleaner image.",
+      "explanation": "SNR is the signal-to-noise ratio; a higher SNR means less random mottle and a cleaner, more diagnostic image.",
       "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
     },
     {

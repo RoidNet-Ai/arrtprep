@@ -660,7 +660,7 @@
         "5 cm"
       ],
       "answer": 2,
-      "explanation": "A minimum distance limits skin dose.",
+      "explanation": "Fixed fluoroscopy units must keep the source at least 38 cm (15 in) from the skin to limit the entrance skin dose.",
       "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
     }
   ]
