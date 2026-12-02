@@ -805,6 +805,97 @@
       "answer": 1,
       "explanation": "With one arm raised and the other depressed, the swimmers view separates the shoulders to show C7-T1.",
       "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+    },
+    {
+      "id": "procedures-063",
+      "q": "A double-contrast upper GI study coats the mucosa using:",
+      "choices": [
+        "Barium alone",
+        "Iodinated IV contrast",
+        "Water-soluble iodinated contrast only",
+        "Barium plus gas-producing crystals"
+      ],
+      "answer": 3,
+      "explanation": "Double-contrast technique distends the stomach with gas from effervescent crystals while barium coats the mucosa.",
+      "source": "RadiologyInfo.org (RSNA/ACR patient information); Frank, Merrill's Atlas, 14th ed."
+    },
+    {
+      "id": "procedures-064",
+      "q": "Standard patient preparation for an upper GI series is:",
+      "choices": [
+        "Nothing to eat or drink for several hours beforehand",
+        "Eat a normal breakfast on the morning of the examination",
+        "A barium shake at home",
+        "A cleansing enema"
+      ],
+      "answer": 0,
+      "explanation": "The stomach must be empty, so patients stay NPO, typically from midnight before the exam.",
+      "source": "RadiologyInfo.org (RSNA/ACR patient information); Frank, Merrill's Atlas, 14th ed."
+    },
+    {
+      "id": "procedures-065",
+      "q": "A barium swallow study primarily evaluates the:",
+      "choices": [
+        "Stomach and the duodenum",
+        "Small bowel",
+        "Pharynx and esophagus",
+        "Colon"
+      ],
+      "answer": 2,
+      "explanation": "A barium swallow follows the bolus through the pharynx and esophagus; the upper GI series adds stomach and duodenum.",
+      "source": "RadiologyInfo.org (RSNA/ACR patient information); Frank, Merrill's Atlas, 14th ed."
+    },
+    {
+      "id": "procedures-066",
+      "q": "After a barium study, the patient should be told to:",
+      "choices": [
+        "Take a strong stimulant laxative immediately afterward",
+        "Avoid all fluids for a day",
+        "Stay NPO until the stool clears",
+        "Expect white or light stools and drink extra fluids"
+      ],
+      "answer": 3,
+      "explanation": "Barium can constipate; extra fluids help clear it, and pale stools for a day or two are expected.",
+      "source": "RadiologyInfo.org (RSNA/ACR patient information); Frank, Merrill's Atlas, 14th ed."
+    },
+    {
+      "id": "procedures-067",
+      "q": "When radiographing a child's possibly fractured extremity, comparison views may be taken of the:",
+      "choices": [
+        "Opposite uninjured limb",
+        "Same limb with higher kVp",
+        "Adjacent joint only",
+        "Chest"
+      ],
+      "answer": 0,
+      "explanation": "Comparison views of the uninjured side help interpret pediatric growth plates and subtle fractures.",
+      "source": "RadiologyInfo.org (RSNA/ACR patient information); Frank, Merrill's Atlas, 14th ed."
+    },
+    {
+      "id": "procedures-068",
+      "q": "Suspected bone injury requires a minimum of how many projections, taken at right angles?",
+      "choices": [
+        "Two",
+        "One",
+        "Five",
+        "Seven"
+      ],
+      "answer": 0,
+      "explanation": "At least two projections 90 degrees apart are needed so a fracture or displacement is not hidden by overlap.",
+      "source": "RadiologyInfo.org (RSNA/ACR patient information); Frank, Merrill's Atlas, 14th ed."
+    },
+    {
+      "id": "procedures-069",
+      "q": "A normal chest x-ray in a patient with suspected pulmonary embolism:",
+      "choices": [
+        "Rules out the embolism",
+        "Confirms community-acquired pneumonia instead of an embolism",
+        "Cannot exclude it; CT angiography or VQ scanning is needed",
+        "Ends the workup"
+      ],
+      "answer": 2,
+      "explanation": "Plain chest radiographs are often normal in PE; CT pulmonary angiography or VQ scanning provides the diagnosis.",
+      "source": "RadiologyInfo.org (RSNA/ACR patient information); Frank, Merrill's Atlas, 14th ed."
     }
   ]
 }

@@ -331,7 +331,7 @@
       "choices": [
         "Lower kVp with higher mAs",
         "Higher kVp with lower mAs",
-        "Removing filtration",
+        "Removing all added filtration",
         "Smaller SID"
       ],
       "answer": 1,
@@ -342,7 +342,7 @@
       "id": "image-027",
       "q": "Which is true about the inverse square law and the exposure to the receptor?",
       "choices": [
-        "It increases as the distance between source and receptor rises",
+        "It increases steadily as the distance between source and receptor rises",
         "It depends on kVp only",
         "Receptor exposure falls by the square of the distance increase",
         "It is unrelated"
@@ -459,7 +459,7 @@
       "id": "image-036",
       "q": "Which detector converts x-rays directly to an electrical signal?",
       "choices": [
-        "Cesium iodide with photodiode",
+        "Cesium iodide coupled to a photodiode array",
         "Image intensifier",
         "CR plate",
         "Amorphous selenium flat panel"
@@ -563,7 +563,7 @@
       "id": "image-044",
       "q": "Why is a longer exposure time used with a low mA setting?",
       "choices": [
-        "To reduce motion by shortening the exposure time",
+        "To reduce patient motion by greatly shortening the exposure time",
         "To lower the heat",
         "To reduce kVp",
         "To maintain mAs while using the small focal spot"
@@ -605,7 +605,7 @@
         "It decreases latitude",
         "No change",
         "It increases latitude",
-        "It eliminates scatter"
+        "It eliminates scatter completely"
       ],
       "answer": 2,
       "explanation": "Higher kVp gives a longer scale of contrast, so more latitude.",

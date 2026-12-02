@@ -250,5 +250,19 @@
   "procedures-059": "Un colon limpio es esencial: dieta baja en residuos, líquidos claros y laxantes recetados eliminan restos fecales.",
   "procedures-060": "El contraste yodado se filtra por los glomérulos renales y opacifica el sistema colector.",
   "procedures-061": "Las costillas bajo el diafragma (anteriores) se toman en AP para mantenerlas cerca del receptor.",
-  "procedures-062": "Con un brazo elevado y el otro bajado, la vista del nadador separa los hombros para mostrar C7-T1."
+  "procedures-062": "Con un brazo elevado y el otro bajado, la vista del nadador separa los hombros para mostrar C7-T1.",
+  "safety-065": "El control de alto nivel permite hasta 176 mGy/min (20 R/min); el modo normal se limita a 88 mGy/min.",
+  "safety-066": "El modo de alto nivel exige activación especial, presión manual continua del operador y una señal sonora continua.",
+  "safety-067": "Los equipos posteriores a junio de 2006 deben mostrar la tasa de kerma en aire y el kerma acumulado en mGy en el puesto del fluoroscopista.",
+  "safety-068": "El respaldo del AEC limita una exposición a 600 mAs u 60 kWs, con señal visible y reinicio manual antes de reutilizar.",
+  "safety-069": "Los temporizadores de fluoroscopia emiten una señal sonora por cada 5 minutos de tiempo de irradiación acumulado.",
+  "patient-065": "Los elevadores mecánicos y ayudas de transferencia quitan la carga de la espalda del personal y son la primera opción recomendada.",
+  "patient-066": "OSHA reporta que la mayoría de las lesiones por manejo manual de pacientes afectan hombros y zona lumbar, evitables con ayudas mecánicas.",
+  "procedures-063": "La técnica de doble contraste distiende el estómago con gas de cristales efervescentes mientras el bario recubre la mucosa.",
+  "procedures-064": "El estómago debe estar vacío, así que el paciente queda en ayunas, normalmente desde la medianoche anterior.",
+  "procedures-065": "El trago de bario sigue el bolo por la faringe y el esófago; la serie de tubo digestivo alto añade estómago y duodeno.",
+  "procedures-066": "El bario puede causar estreñimiento; los líquidos extra ayudan a eliminarlo y las heces pálidas uno o dos días son esperables.",
+  "procedures-067": "Las vistas comparativas del lado sano ayudan a interpretar las placas de crecimiento y fracturas sutiles en niños.",
+  "procedures-068": "Se necesitan al menos dos proyecciones a 90 grados para que una fractura o desplazamiento no quede oculta por solapamiento.",
+  "procedures-069": "La radiografía de tórax suele ser normal en el embolismo pulmonar; el diagnóstico requiere angio-TC pulmonar o gammagrafía V/Q."
 }

@@ -831,6 +831,71 @@
       "answer": 1,
       "explanation": "Modern guidance ended routine gonadal shielding because it offers little benefit and can obscure anatomy or cause repeats.",
       "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+    },
+    {
+      "id": "safety-065",
+      "q": "Under 21 CFR 1020.32, with a fluoroscopy high-level control activated, the maximum entrance air kerma rate is:",
+      "choices": [
+        "44 mGy per minute or less",
+        "88 mGy per minute",
+        "220 mGy per minute",
+        "176 mGy per minute"
+      ],
+      "answer": 3,
+      "explanation": "High-level control allows up to 176 mGy/min (20 R/min); normal mode is limited to 88 mGy/min.",
+      "source": "21 CFR 1020.32 (FDA fluoroscopic equipment performance standard); 21 CFR 1020.31 (radiographic equipment)"
+    },
+    {
+      "id": "safety-066",
+      "q": "A fluoroscopy high-level control may operate only when:",
+      "choices": [
+        "The radiologist initials the daily fluoroscopy logbook before the first case of the morning",
+        "The room lights are dimmed",
+        "The operator holds continuous manual activation, with a continuous audible signal sounding",
+        "The patient signs a separate consent"
+      ],
+      "answer": 2,
+      "explanation": "High-level mode needs special activation, continuous manual pressure and a continuous audible signal to the fluoroscopist.",
+      "source": "21 CFR 1020.32 (FDA fluoroscopic equipment performance standard); 21 CFR 1020.31 (radiographic equipment)"
+    },
+    {
+      "id": "safety-067",
+      "q": "Fluoroscopic equipment made after June 2006 must display which values at the fluoroscopist's working position?",
+      "choices": [
+        "Only the exposure time",
+        "Air kerma rate and cumulative air kerma in mGy",
+        "The technologist's accumulated annual occupational dose",
+        "The room temperature"
+      ],
+      "answer": 1,
+      "explanation": "Post-June 2006 units must show air kerma rate and cumulative air kerma (mGy) where the fluoroscopist works.",
+      "source": "21 CFR 1020.32 (FDA fluoroscopic equipment performance standard); 21 CFR 1020.31 (radiographic equipment)"
+    },
+    {
+      "id": "safety-068",
+      "q": "Under 21 CFR 1020.31, an automatic exposure control backup must limit one exposure (at 51 kVp or more) to:",
+      "choices": [
+        "100 mAs",
+        "600 mAs or 60 kWs",
+        "2,000 mAs at any kVp",
+        "50 mAs"
+      ],
+      "answer": 1,
+      "explanation": "The AEC backup caps an exposure at 600 mAs or 60 kWs, with a visible signal and manual reset before reuse.",
+      "source": "21 CFR 1020.32 (FDA fluoroscopic equipment performance standard); 21 CFR 1020.31 (radiographic equipment)"
+    },
+    {
+      "id": "safety-069",
+      "q": "During fluoroscopy, an audible signal must alert the fluoroscopist after each interval of irradiation time of:",
+      "choices": [
+        "1 minute",
+        "5 minutes",
+        "15 minutes",
+        "30 minutes"
+      ],
+      "answer": 1,
+      "explanation": "Fluoroscopy timers sound an audible signal for each 5 minutes of cumulative irradiation time during a procedure.",
+      "source": "21 CFR 1020.32 (FDA fluoroscopic equipment performance standard); 21 CFR 1020.31 (radiographic equipment)"
     }
   ]
 }

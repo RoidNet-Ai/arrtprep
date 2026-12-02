@@ -109,7 +109,7 @@
       "q": "Which legal term describes touching a patient without consent?",
       "choices": [
         "Battery",
-        "Assault",
+        "Assault charge",
         "Libel",
         "Slander"
       ],
@@ -215,7 +215,7 @@
         "12 to 20 breaths per minute",
         "5 to 8 breaths per minute",
         "30 to 40 breaths per minute",
-        "20 to 30 breaths per minute"
+        "20 to 30 breaths per minute at rest"
       ],
       "answer": 0,
       "explanation": "A normal adult breathes 12 to 20 times per minute. Rates outside this range should be reported.",
@@ -251,7 +251,7 @@
       "id": "patient-020",
       "q": "Where should a urinary drainage bag be kept during a patient transfer?",
       "choices": [
-        "Above the level of the bladder",
+        "Raised above the level of the bladder",
         "On the patient's chest",
         "Clamped and lifted overhead",
         "Below the level of the bladder"
@@ -831,6 +831,32 @@
       "answer": 0,
       "explanation": "The physician performing the procedure must explain risks and benefits; the technologist verifies consent.",
       "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+    },
+    {
+      "id": "patient-065",
+      "q": "Per OSHA safe patient handling guidance, the best way to move a patient who cannot assist is:",
+      "choices": [
+        "A mechanical lift or transfer assist device",
+        "A two-person manual lift from under the arms",
+        "One strong technologist lifting alone",
+        "Sliding the patient by the drawsheet corners"
+      ],
+      "answer": 0,
+      "explanation": "Mechanical lifts and transfer aids remove the load from staff spines and are the recommended first choice.",
+      "source": "OSHA Safe Patient Handling guidance; Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed."
+    },
+    {
+      "id": "patient-066",
+      "q": "Manual patient handling injures healthcare workers most often in the:",
+      "choices": [
+        "Wrists and hands",
+        "Knees, ankles and the feet",
+        "Shoulders and lower back",
+        "Neck only"
+      ],
+      "answer": 2,
+      "explanation": "OSHA reports most patient-handling injuries to the shoulders and lumbar spine, which mechanical aids prevent.",
+      "source": "OSHA Safe Patient Handling guidance; Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed."
     }
   ]
 }
