@@ -662,6 +662,175 @@
       "answer": 2,
       "explanation": "Fixed fluoroscopy units must keep the source at least 38 cm (15 in) from the skin to limit the entrance skin dose.",
       "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+    },
+    {
+      "id": "safety-052",
+      "q": "The annual occupational effective dose limit for a radiographer's whole body is:",
+      "choices": [
+        "5 mSv (0.5 rem)",
+        "50 mSv (5 rem)",
+        "150 mSv (15 rem)",
+        "500 mSv (50 rem)"
+      ],
+      "answer": 1,
+      "explanation": "10 CFR 20 and NCRP 116 set the occupational whole-body effective dose limit at 50 mSv per year.",
+      "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+    },
+    {
+      "id": "safety-053",
+      "q": "The annual effective dose limit for a member of the general public from licensed operations is:",
+      "choices": [
+        "0.1 mSv",
+        "1 mSv",
+        "5 mSv",
+        "50 mSv"
+      ],
+      "answer": 1,
+      "explanation": "Regulations limit public exposure from licensed sources to 1 mSv per year.",
+      "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+    },
+    {
+      "id": "safety-054",
+      "q": "For a declared pregnant worker, the embryo/fetus dose limit for the entire gestation is:",
+      "choices": [
+        "0.5 mSv",
+        "5 mSv",
+        "50 mSv",
+        "500 mSv"
+      ],
+      "answer": 1,
+      "explanation": "The embryo/fetus limit is 5 mSv for the whole gestation, with about 0.5 mSv per month recommended.",
+      "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+    },
+    {
+      "id": "safety-055",
+      "q": "The three cardinal principles of radiation protection are:",
+      "choices": [
+        "Filtration, collimation and grids",
+        "Time, distance and shielding",
+        "kVp, mA and seconds",
+        "Speed, resolution and contrast"
+      ],
+      "answer": 1,
+      "explanation": "Minimizing time, maximizing distance and using shielding are the cardinal protection principles.",
+      "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+    },
+    {
+      "id": "safety-056",
+      "q": "Doubling the distance from a point source reduces the exposure to:",
+      "choices": [
+        "One half",
+        "One quarter",
+        "One eighth",
+        "It stays the same"
+      ],
+      "answer": 1,
+      "explanation": "By the inverse square law, doubling distance reduces intensity to one fourth of the original.",
+      "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+    },
+    {
+      "id": "safety-057",
+      "q": "The minimum total filtration for a diagnostic x-ray tube operated above 70 kVp is:",
+      "choices": [
+        "0.5 mm Al",
+        "1.5 mm Al",
+        "2.5 mm Al",
+        "5.0 mm Al"
+      ],
+      "answer": 2,
+      "explanation": "Tubes used above 70 kVp require at least 2.5 mm aluminum equivalent total filtration to absorb soft rays.",
+      "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+    },
+    {
+      "id": "safety-058",
+      "q": "The minimum lead equivalence of a protective apron worn during fluoroscopy is:",
+      "choices": [
+        "0.1 mm Pb",
+        "0.25 mm Pb",
+        "0.5 mm Pb",
+        "1.5 mm Pb"
+      ],
+      "answer": 2,
+      "explanation": "Aprons of at least 0.5 mm lead equivalence are required for personnel in the fluoroscopy room.",
+      "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+    },
+    {
+      "id": "safety-059",
+      "q": "Tight collimation reduces patient dose mainly by:",
+      "choices": [
+        "Increasing beam energy",
+        "Reducing the volume of tissue irradiated",
+        "Warming up the anode",
+        "Shortening the filament life"
+      ],
+      "answer": 1,
+      "explanation": "Smaller fields irradiate less tissue, which lowers both patient dose and scatter.",
+      "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+    },
+    {
+      "id": "safety-060",
+      "q": "During a mobile radiographic exposure, the technologist should stand:",
+      "choices": [
+        "Right beside the patient",
+        "At least 2 m (6 ft) from the source, wearing an apron",
+        "In the direct beam to comfort the patient",
+        "Outside the room with the door open"
+      ],
+      "answer": 1,
+      "explanation": "Standing at least 6 feet away with an apron combines distance and shielding during mobile exposures.",
+      "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+    },
+    {
+      "id": "safety-061",
+      "q": "When wearing a lead apron, the whole-body personnel dosimeter should be worn:",
+      "choices": [
+        "Outside the apron at the collar",
+        "At waist or chest level under the apron",
+        "On the wrist outside the apron",
+        "In a pocket of the apron"
+      ],
+      "answer": 1,
+      "explanation": "Under the apron at waist or chest level measures the dose to protected organs; a collar badge estimates thyroid and lens dose.",
+      "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+    },
+    {
+      "id": "safety-062",
+      "q": "Gastrointestinal syndrome after acute whole-body exposure appears at doses of about:",
+      "choices": [
+        "0.1 Gy",
+        "0.5 Gy",
+        "2 Gy",
+        "10 Gy"
+      ],
+      "answer": 3,
+      "explanation": "GI syndrome follows acute whole-body doses around 10 Gy; hematopoietic syndrome appears near 2 Gy.",
+      "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+    },
+    {
+      "id": "safety-063",
+      "q": "A radiation-induced cataract is an example of a:",
+      "choices": [
+        "Stochastic effect with no threshold",
+        "Deterministic effect with a threshold",
+        "Genetic effect",
+        "Psychosomatic effect"
+      ],
+      "answer": 1,
+      "explanation": "Cataracts are tissue reactions with a dose threshold; severity rises with dose above it.",
+      "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
+    },
+    {
+      "id": "safety-064",
+      "q": "Current AAPM guidance on routine gonadal and fetal shielding during diagnostic exams says to:",
+      "choices": [
+        "Always shield every patient",
+        "Discontinue routine patient shielding",
+        "Double the apron thickness",
+        "Shield only pediatric patients"
+      ],
+      "answer": 1,
+      "explanation": "Modern guidance ended routine gonadal shielding because it offers little benefit and can obscure anatomy or cause repeats.",
+      "source": "Bushong, Radiologic Science for Technologists, 12th ed.; NCRP Report 160 and 116; 10 CFR 20"
     }
   ]
 }

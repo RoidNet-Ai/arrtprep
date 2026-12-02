@@ -636,6 +636,175 @@
       "answer": 0,
       "explanation": "Residual signal appears on the next image.",
       "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+    },
+    {
+      "id": "image-050",
+      "q": "Increasing the kVp primarily:",
+      "choices": [
+        "Increases image contrast",
+        "Has no effect on contrast",
+        "Decreases image contrast",
+        "Eliminates scatter"
+      ],
+      "answer": 2,
+      "explanation": "Higher kVp increases beam penetration, which produces a longer scale (lower) contrast.",
+      "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+    },
+    {
+      "id": "image-051",
+      "q": "Doubling the mAs while other factors stay constant will:",
+      "choices": [
+        "Halve the receptor exposure",
+        "Double the focal spot size",
+        "Cut contrast in half",
+        "Double the receptor exposure"
+      ],
+      "answer": 3,
+      "explanation": "Receptor exposure is directly proportional to mAs, so doubling mAs doubles the exposure.",
+      "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+    },
+    {
+      "id": "image-052",
+      "q": "Increasing kVp by 15% has about the same effect on receptor exposure as:",
+      "choices": [
+        "Doubling the mAs",
+        "Halving the mAs",
+        "Doubling the SID",
+        "Using a smaller focal spot"
+      ],
+      "answer": 0,
+      "explanation": "The 15% rule: a 15% kVp increase approximately doubles receptor exposure, like doubling mAs.",
+      "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+    },
+    {
+      "id": "image-053",
+      "q": "Increasing object-to-image receptor distance (OID) increases:",
+      "choices": [
+        "Spatial resolution",
+        "Beam intensity at the patient",
+        "Magnification and unsharpness",
+        "Grid efficiency"
+      ],
+      "answer": 2,
+      "explanation": "More OID spreads the diverging beam farther before the image forms, so the part magnifies and edges blur.",
+      "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+    },
+    {
+      "id": "image-054",
+      "q": "Using the small focal spot improves:",
+      "choices": [
+        "Heat capacity",
+        "Exposure latitude",
+        "Beam penetration",
+        "Spatial resolution"
+      ],
+      "answer": 3,
+      "explanation": "A smaller focal spot produces less penumbra, giving sharper recorded detail and better spatial resolution.",
+      "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+    },
+    {
+      "id": "image-055",
+      "q": "Compared with an 8:1 grid, a 12:1 grid:",
+      "choices": [
+        "Absorbs more scatter but demands more precise centering",
+        "Absorbs less scatter",
+        "Needs no centering at all",
+        "Lowers patient dose"
+      ],
+      "answer": 0,
+      "explanation": "Higher-ratio grids clean up more scatter but are less forgiving of centering and angulation errors.",
+      "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+    },
+    {
+      "id": "image-056",
+      "q": "Grid cutoff caused by an off-center grid appears on the image as:",
+      "choices": [
+        "Increased contrast everywhere",
+        "A bright band down the middle",
+        "Overall loss of receptor exposure",
+        "Magnification of the anatomy"
+      ],
+      "answer": 2,
+      "explanation": "Lateral decentering absorbs primary beam across the field, so the whole image loses exposure.",
+      "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+    },
+    {
+      "id": "image-057",
+      "q": "An automatic exposure control (AEC) terminates the exposure when:",
+      "choices": [
+        "The ionization chamber reaches its preset signal",
+        "A fixed time elapses",
+        "The anode reaches its heat limit",
+        "The technologist releases the switch at 1 second"
+      ],
+      "answer": 0,
+      "explanation": "AEC chambers measure radiation reaching the receptor and stop the exposure at a preset signal level.",
+      "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+    },
+    {
+      "id": "image-058",
+      "q": "In digital radiography, a moderately overexposed image can still look acceptable because:",
+      "choices": [
+        "The patient absorbs the extra radiation",
+        "kVp drops automatically",
+        "The grid absorbs the excess",
+        "Processing rescales the data to proper brightness"
+      ],
+      "answer": 3,
+      "explanation": "Digital systems rescale raw values to display brightness, hiding overexposure; the exposure indicator reveals it.",
+      "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+    },
+    {
+      "id": "image-059",
+      "q": "An exposure indicator well above the vendor's target range means the image was:",
+      "choices": [
+        "Underexposed",
+        "Correctly exposed",
+        "Overexposed",
+        "Taken with a grid error"
+      ],
+      "answer": 2,
+      "explanation": "High exposure index values mean more radiation reached the receptor than needed: overexposure.",
+      "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+    },
+    {
+      "id": "image-060",
+      "q": "In a flat-panel DR detector, spatial resolution improves as:",
+      "choices": [
+        "Pixel size decreases",
+        "Pixel size increases",
+        "Scintillator thickness increases",
+        "SID decreases"
+      ],
+      "answer": 0,
+      "explanation": "Smaller detector elements sample the image more finely, raising spatial resolution.",
+      "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+    },
+    {
+      "id": "image-061",
+      "q": "Because of the anode heel effect, radiation intensity is greatest on which side of the beam?",
+      "choices": [
+        "The cathode side",
+        "The anode side",
+        "The exact center",
+        "It is uniform across the field"
+      ],
+      "answer": 0,
+      "explanation": "Photons are absorbed in the anode on its side of the field, so intensity is higher toward the cathode side.",
+      "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
+    },
+    {
+      "id": "image-062",
+      "q": "The rotating anode allows higher tube loads because it:",
+      "choices": [
+        "Increases the kVp automatically",
+        "Reduces the heel effect",
+        "Spreads heat over a larger target area",
+        "Eliminates the need for filtration"
+      ],
+      "answer": 2,
+      "explanation": "Rotation spreads the electron stream over a track instead of a point, so the target tolerates more heat.",
+      "source": "Bushong, Radiologic Science for Technologists, 12th ed.; Carlton & Adler, Principles of Radiographic Imaging, 6th ed."
     }
   ]
 }

@@ -649,6 +649,162 @@
       "answer": 1,
       "explanation": "The routine ankle series is AP, oblique (mortise) and lateral; three views are needed to show the joint and catch fractures.",
       "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed."
+    },
+    {
+      "id": "procedures-051",
+      "q": "A PA chest projection is preferred over AP mainly because it:",
+      "choices": [
+        "Shows the clavicles better",
+        "Requires no grid",
+        "Uses less kVp",
+        "Reduces magnification of the heart"
+      ],
+      "answer": 3,
+      "explanation": "Placing the heart closer to the receptor minimizes its magnification and gives a truer cardiac size.",
+      "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+    },
+    {
+      "id": "procedures-052",
+      "q": "The standard source-to-image distance for an upright PA chest radiograph is:",
+      "choices": [
+        "180 cm (72 in)",
+        "100 cm (40 in)",
+        "150 cm (60 in)",
+        "90 cm (36 in)"
+      ],
+      "answer": 0,
+      "explanation": "The 180 cm (72 in) SID limits magnification and unsharpness of the heart and lungs.",
+      "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+    },
+    {
+      "id": "procedures-053",
+      "q": "The AP axial (Towne) projection of the skull best demonstrates the:",
+      "choices": [
+        "Frontal sinuses",
+        "Mandibular body",
+        "Nasal bones",
+        "Occipital bone and foramen magnum"
+      ],
+      "answer": 3,
+      "explanation": "Towne projection throws the petrous ridges below the occipital bone and opens the foramen magnum.",
+      "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+    },
+    {
+      "id": "procedures-054",
+      "q": "A lateral cervical spine image must include:",
+      "choices": [
+        "C1 through T1, with the C7-T1 junction visible",
+        "Only C1-C4",
+        "The entire skull",
+        "The upper five ribs"
+      ],
+      "answer": 0,
+      "explanation": "All seven cervical vertebrae and the C7-T1 junction must be shown, or a swimmers view is added.",
+      "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+    },
+    {
+      "id": "procedures-055",
+      "q": "The scaphoid is best demonstrated with a PA wrist using:",
+      "choices": [
+        "Ulnar deviation",
+        "Radial deviation",
+        "Flexion",
+        "Extension"
+      ],
+      "answer": 0,
+      "explanation": "Ulnar deviation opens the scaphoid and stretches it into full profile for fracture detection.",
+      "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+    },
+    {
+      "id": "procedures-056",
+      "q": "Weight-bearing images of the acromioclavicular joints are used to demonstrate:",
+      "choices": [
+        "Fracture healing",
+        "Bone density",
+        "Joint separation",
+        "Rotator cuff tears"
+      ],
+      "answer": 2,
+      "explanation": "Weights widen an injured AC joint, making separation visible compared with the unweighted view.",
+      "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+    },
+    {
+      "id": "procedures-057",
+      "q": "For an AP knee, central ray angulation is chosen according to the:",
+      "choices": [
+        "Patient's age",
+        "Room temperature",
+        "Width of the grid",
+        "Distance from ASIS to tabletop"
+      ],
+      "answer": 3,
+      "explanation": "CR angle follows the ASIS-to-tabletop distance so the beam parallels the tibial plateau.",
+      "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+    },
+    {
+      "id": "procedures-058",
+      "q": "An oblique lumbar spine projection demonstrates the pars interarticularis, seen as the:",
+      "choices": [
+        "Neck of the Scottie dog",
+        "Eye of the Scottie dog",
+        "Ear of the Scottie dog",
+        "Tail of the Scottie dog"
+      ],
+      "answer": 0,
+      "explanation": "On a lumbar oblique, the pars interarticularis forms the neck of the Scottie dog; a defect there means spondylolysis.",
+      "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+    },
+    {
+      "id": "procedures-059",
+      "q": "Proper preparation for a barium enema includes:",
+      "choices": [
+        "A fatty meal the night before",
+        "No preparation at all",
+        "A low-residue diet and bowel cleansing",
+        "Drinking 2 liters of barium at home"
+      ],
+      "answer": 2,
+      "explanation": "A clean colon is essential: low-residue diet, clear liquids and prescribed laxatives remove fecal debris.",
+      "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+    },
+    {
+      "id": "procedures-060",
+      "q": "During an intravenous urogram (IVU), the contrast medium is excreted mainly by the:",
+      "choices": [
+        "Liver",
+        "Spleen",
+        "Gallbladder",
+        "Kidneys"
+      ],
+      "answer": 3,
+      "explanation": "Iodinated contrast is filtered by the renal glomeruli, which opacifies the collecting system.",
+      "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+    },
+    {
+      "id": "procedures-061",
+      "q": "For ribs below the diaphragm, the routine projection is:",
+      "choices": [
+        "PA",
+        "AP",
+        "Lateral only",
+        "Axial"
+      ],
+      "answer": 1,
+      "explanation": "Below-diaphragm (anterior) ribs are imaged AP to keep the ribs of interest close to the receptor.",
+      "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
+    },
+    {
+      "id": "procedures-062",
+      "q": "The swimmers lateral projection is used when:",
+      "choices": [
+        "The apices are cut off on the AP chest",
+        "C7-T1 is not seen on the lateral cervical spine",
+        "The patient cannot hold a breath",
+        "A rib fracture is suspected"
+      ],
+      "answer": 1,
+      "explanation": "With one arm raised and the other depressed, the swimmers view separates the shoulders to show C7-T1.",
+      "source": "Frank, Merrill's Atlas of Radiographic Positions and Radiologic Procedures, 14th ed.; Bontrager's Textbook of Radiographic Positioning, 10th ed."
     }
   ]
 }

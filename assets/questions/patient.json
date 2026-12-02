@@ -662,6 +662,175 @@
       "answer": 2,
       "explanation": "Simple, honest, age-appropriate explanations build trust and cooperation, which lowers a child's anxiety before the exam.",
       "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+    },
+    {
+      "id": "patient-052",
+      "q": "What is the normal resting pulse range for a healthy adult?",
+      "choices": [
+        "40-60 beats per minute",
+        "120-140 beats per minute",
+        "100-120 beats per minute",
+        "60-100 beats per minute"
+      ],
+      "answer": 3,
+      "explanation": "The normal adult resting pulse is 60-100 beats per minute; athletes may sit lower.",
+      "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+    },
+    {
+      "id": "patient-053",
+      "q": "A patient develops hives and wheezing minutes after IV contrast. What should the technologist do first?",
+      "choices": [
+        "Finish the injection quickly, then observe",
+        "Place the patient prone and wait for it to pass",
+        "Give an oral antihistamine and continue the exam",
+        "Stop the injection, call for emergency help and support the airway"
+      ],
+      "answer": 3,
+      "explanation": "A contrast reaction can progress to anaphylaxis; stop the injection, summon help and maintain the airway.",
+      "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+    },
+    {
+      "id": "patient-054",
+      "q": "Which of the following is an objective sign rather than a symptom?",
+      "choices": [
+        "Nausea",
+        "Pain",
+        "Dizziness",
+        "Vomiting"
+      ],
+      "answer": 3,
+      "explanation": "Vomiting can be observed and measured by others; nausea, pain and dizziness are reported symptoms.",
+      "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+    },
+    {
+      "id": "patient-055",
+      "q": "The systolic blood pressure represents:",
+      "choices": [
+        "Venous return pressure",
+        "Arterial pressure during ventricular relaxation",
+        "The speed of the pulse wave",
+        "Arterial pressure during ventricular contraction"
+      ],
+      "answer": 3,
+      "explanation": "Systole is ventricular contraction, so systolic pressure is the peak arterial pressure during contraction.",
+      "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+    },
+    {
+      "id": "patient-056",
+      "q": "Standard (universal) precautions should be used with:",
+      "choices": [
+        "Only patients with known infections",
+        "Only patients on isolation",
+        "Only surgical patients",
+        "All patients, regardless of diagnosis"
+      ],
+      "answer": 3,
+      "explanation": "Standard precautions treat blood and body fluids of every patient as potentially infectious.",
+      "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+    },
+    {
+      "id": "patient-057",
+      "q": "When transferring a patient from a stretcher to the table, safe body mechanics include:",
+      "choices": [
+        "Bending at the waist and lifting with the back",
+        "Twisting while carrying the patient",
+        "Keeping the back straight and lifting with the legs",
+        "Pulling the patient by the arms"
+      ],
+      "answer": 2,
+      "explanation": "Keeping the back straight and lifting with the legs protects the spine during patient transfers.",
+      "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+    },
+    {
+      "id": "patient-058",
+      "q": "Before injecting iodinated contrast, the technologist must verify the patient's:",
+      "choices": [
+        "Favorite pharmacy",
+        "Diet preferences",
+        "Insurance status",
+        "Allergy history and prior contrast reactions"
+      ],
+      "answer": 3,
+      "explanation": "A history of allergy or prior contrast reaction changes the risk and may require premedication or another study.",
+      "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+    },
+    {
+      "id": "patient-059",
+      "q": "Shock caused by severe blood loss is classified as:",
+      "choices": [
+        "Cardiogenic",
+        "Septic",
+        "Hypovolemic",
+        "Neurogenic"
+      ],
+      "answer": 2,
+      "explanation": "Loss of circulating volume from hemorrhage causes hypovolemic shock.",
+      "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+    },
+    {
+      "id": "patient-060",
+      "q": "The normal resting respiratory rate for an adult is:",
+      "choices": [
+        "12-20 breaths per minute",
+        "8-10 breaths per minute",
+        "25-30 breaths per minute",
+        "30-40 breaths per minute"
+      ],
+      "answer": 0,
+      "explanation": "A normal adult breathes 12-20 times per minute at rest; rates outside this range should be noted.",
+      "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+    },
+    {
+      "id": "patient-061",
+      "q": "During radiography on a patient with an IV line, the IV bag should be kept:",
+      "choices": [
+        "Below the insertion site",
+        "At the same height as the hand",
+        "Above the insertion site",
+        "Lying flat on the table"
+      ],
+      "answer": 2,
+      "explanation": "Keeping the bag above the insertion site maintains gravity flow and prevents blood backing into the line.",
+      "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+    },
+    {
+      "id": "patient-062",
+      "q": "When documenting a contrast reaction, the record should include:",
+      "choices": [
+        "Only the final outcome",
+        "Just the patient's room number",
+        "The drug, dose, time, symptoms and treatment given",
+        "Only the technologist's opinion of the cause"
+      ],
+      "answer": 2,
+      "explanation": "Complete documentation lists the agent, dose, time, observed symptoms and all treatment given.",
+      "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+    },
+    {
+      "id": "patient-063",
+      "q": "The best way to give instructions to a patient with a hearing impairment is to:",
+      "choices": [
+        "Shout into the affected ear",
+        "Ask a family member to take the patient home",
+        "Write nothing and gesture only",
+        "Face the patient and speak clearly at a normal pace"
+      ],
+      "answer": 3,
+      "explanation": "Facing the patient lets them read lips and facial cues; clear normal speech works better than shouting.",
+      "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
+    },
+    {
+      "id": "patient-064",
+      "q": "Informed consent for an invasive radiologic procedure is obtained by the:",
+      "choices": [
+        "Radiologist or physician performing the procedure",
+        "Technologist performing the exposure",
+        "Front-desk receptionist",
+        "Patient's insurance company"
+      ],
+      "answer": 0,
+      "explanation": "The physician performing the procedure must explain risks and benefits; the technologist verifies consent.",
+      "source": "Adler & Carlton, Introduction to Radiologic and Imaging Sciences and Patient Care, 7th ed.; CDC Standard Precautions"
     }
   ]
 }
